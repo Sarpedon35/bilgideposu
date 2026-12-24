@@ -65,7 +65,8 @@ nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{color:inherit;font-weight:800;t
 
 <section class="band" id="iletisim"><div class="two" style="align-items:start"><form id="form"><h2>Bize yazın</h2><p>Bir konu önerin ya da aklınıza takılanı sorun.</p>
 <label for="ad">Adınız</label><input id="ad" autocomplete="name" required style="margin-bottom:16px"><label for="mesaj">Mesajınız</label><textarea id="mesaj" rows="5" required style="margin-bottom:16px"></textarea>
-<button class="btn">Mesajı kopyala</button><p id="durum" role="status" style="margin-top:12px"></p></form>
+<button class="btn">Mesajı kopyala</button><p id="durum" role="status" style="margin-top:12px"></p>
+<p>Kopyaladığınız mesajı şu adrese gönderin: <a href="mailto:ardaozgun@bilgideposu.online"><b>ardaozgun@bilgideposu.online</b></a></p></form>
 <div><h2>Dolandırıldıysanız</h2><ol style="padding-left:22px;margin:0"><li><b>Bankanızı arayın.</b> Numarayı kartınızın arkasından alın, kartı ve hesabı kapattırın.</li><li><b>Parolanızı değiştirin.</b> Aynı parolayı kullandığınız her hesapta yapın ve açık oturumları kapatın.</li><li><b>Kanıtları saklayın.</b> Mesajları silmeyin, ekran görüntüsü ve dekontları kaydedin.</li><li><b>Şikâyetçi olun.</b> En yakın polis merkezine veya savcılığa başvurun. Acil durumda 112’yi arayın.</li><li><b>Zararlı siteyi bildirin.</b> <a href="https://www.usom.gov.tr">USOM</a> zararlı bağlantı ihbarlarını alır.</li></ol></div></div></section>
 </div>
 
@@ -148,7 +149,7 @@ $('password').oninput=parola;$('goster').onclick=()=>{const e=$('password'),t=e.
 function uret(){const A='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789!#%*+-=?',o=[],r=new Uint8Array(1);while(o.length<16){crypto.getRandomValues(r);const m=256-256%A.length;if(r[0]<m)o.push(A[r[0]%A.length])}$('uretilen').textContent=o.join('');$('kopyala').textContent='Kopyala'}
 $('uret').onclick=uret;
 $('kopyala').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('uretilen').textContent);b.textContent='Kopyalandı'}catch{b.textContent='Elle seçip kopyalayın'}};
-$('form').onsubmit=async e=>{e.preventDefault();try{await navigator.clipboard.writeText(`${$('mesaj').value}\n\n${$('ad').value}`);$('durum').textContent='Mesaj kopyalandı. Şimdi e-postanıza yapıştırıp gönderin.'}catch{$('durum').textContent='Kopyalanamadı. Metni elle seçip kopyalayın.'}};
+$('form').onsubmit=async e=>{e.preventDefault();try{await navigator.clipboard.writeText(`${$('mesaj').value}\n\n${$('ad').value}`);$('durum').textContent='Mesaj kopyalandı. Şimdi e-postanıza yapıştırıp aşağıdaki adrese gönderin.'}catch{$('durum').textContent='Kopyalanamadı. Metni elle seçip kopyalayın.'}};
 const hot=window.claude?.hot;let live=0;function save(){if(live)hot?.snapshot(()=>({ans,cur,ad:$('ad').value,mesaj:$('mesaj').value}))}
 $('ad').oninput=$('mesaj').oninput=save;
 function start(d){if(d?.ans){ans=d.ans;cur=d.cur|0;$('ad').value=d.ad||'';$('mesaj').value=d.mesaj||''}live=1;quiz();parola();uret();route(1)}
