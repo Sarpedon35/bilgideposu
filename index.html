@@ -2,7 +2,7 @@
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bilgi Deposu</title>
-<meta name="claude:search" content="Bilgi Deposu, herkes için Türkçe siber güvenlik farkındalık sitesi. Altı blog yazısı, sekiz soruluk güvenlik testi, parola gücü ölçer, hakkımızda ve iletişim bölümleri var. Sarı ve kobalt mavisi, resimli bir depo rafı görünümünde. Cybersecurity awareness website, phishing quiz, password strength checker.">
+<meta name="claude:search" content="Bilgi Deposu, öğrenciler ve herkes için Türkçe siber güvenlik eğitim sitesi. Temelden ileri düzeye dört basamakta on altı ayrıntılı konu, alıştırmalar, on altı soruluk test ve parola gücü ölçer var. Sarı ve kobalt mavisi, resimli bir depo rafı görünümünde. Cybersecurity course, phishing, encryption, network and web security, quiz, password strength checker.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#101838);--ink:light-dark(#17205a,#eef1ff);--sun:light-dark(#ffcb3d,#1b2a6e);--blue:light-dark(#2447d8,#2c4be0);--red:#ff5038;--soft:light-dark(#fff1c4,#1b2552);--rack:light-dark(#2447d8,#6d8aff);--link:light-dark(#2447d8,#ffcb3d)}
@@ -23,8 +23,8 @@ input,textarea{width:100%;min-height:50px;padding:11px 14px;border:2px solid #17
 <style>header{background:var(--sun);padding:14px max(16px,calc(50vw - 590px));display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between}
 .logo{display:flex;gap:10px;align-items:center;font:800 25px/1 "Baloo 2",sans-serif;color:var(--ink);text-decoration:none;min-height:44px}
 nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{color:inherit;font-weight:800;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}nav a:hover{text-decoration:underline;text-underline-offset:5px}
-#hero{background:var(--sun);padding-top:clamp(16px,3vw,36px);padding-bottom:0}#hero .two{align-items:end}#hero .txt{align-self:center;padding-bottom:28px}#raf{display:block;width:100%;max-width:620px;margin:auto}
-#raf a{cursor:pointer}#raf .it{transition:transform .2s}#raf a:hover .it{transform:translateY(-7px)}#raf text{font:800 19px Nunito,sans-serif;fill:#17205a;text-anchor:middle}</style>
+#hero{background:var(--sun);padding-top:clamp(16px,3vw,36px);padding-bottom:0}#hero .two{align-items:end}#hero .txt{align-self:center;padding-bottom:28px}#raf{display:block;width:100%;max-width:530px;margin:auto}
+#raf a{cursor:pointer}#raf .it{transition:transform .2s}#raf a:hover .it{transform:translateY(-7px)}#raf text{font:800 23px Nunito,sans-serif;fill:#17205a;text-anchor:middle}</style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-olta" viewBox="0 0 160 150"><rect x="38" y="4" width="84" height="20" rx="6" fill="#ff5038"/><path d="M80 4h42v14a6 6 0 0 1-6 6H80z" fill="#d93a24"/><path d="M44 24h72c4 12 16 16 16 32v78a16 16 0 0 1-16 16H44a16 16 0 0 1-16-16V56c0-16 12-20 16-32z" fill="#e3f6ff"/><path d="M28 66q26-9 52 0t52 0v68a16 16 0 0 1-16 16H44a16 16 0 0 1-16-16z" fill="#5cc3f2"/><path d="M80 24v46c0 14-17 14-17 1" fill="none" stroke="#17205a" stroke-width="3.5" stroke-linecap="round"/><path d="M58 106c14-22 42-20 54 0-12 20-40 22-54 0zM62 106L42 91v30z" fill="#ff8a2b"/><path d="M58 106c14 20 42 20 54 0-14 6-38 7-54 0z" fill="#e86a10"/><circle cx="97" cy="101" r="4.5" fill="#17205a"/><path d="M40 60v66" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/></symbol>
@@ -33,24 +33,35 @@ nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{color:inherit;font-weight:800;t
 <symbol id="i-wifi" viewBox="0 0 160 150"><path d="M36 98V52M124 98V52" stroke="#17205a" stroke-width="8" stroke-linecap="round"/><path d="M52 42q28-26 56 0M64 58q16-14 32 0" fill="none" stroke="#ff5038" stroke-width="9" stroke-linecap="round"/><circle cx="80" cy="74" r="6.5" fill="#ff5038"/><path d="M28 94h104a10 10 0 0 1 10 9l4 29a10 10 0 0 1-10 11H24a10 10 0 0 1-10-11l4-29a10 10 0 0 1 10-9z" fill="#fff"/><path d="M15 126h130l1 6a10 10 0 0 1-10 11H24a10 10 0 0 1-10-11z" fill="#cdd6ff"/><path d="M28 143h20v7H28zM112 143h20v7h-20z" fill="#17205a"/><circle cx="40" cy="111" r="5" fill="#1f9e8f"/><circle cx="58" cy="111" r="5" fill="#1f9e8f"/><circle cx="76" cy="111" r="5" fill="#ffb300"/></symbol>
 <symbol id="i-yedek" viewBox="0 0 160 150"><path d="M34 26h34v66H34z" fill="#ff8fb4" transform="rotate(-6 50 60)"/><path d="M42 32h18v18H42z" fill="#fff" transform="rotate(-6 50 60)"/><rect x="70" y="10" width="34" height="80" rx="5" fill="#17205a"/><rect x="77" y="20" width="20" height="26" rx="3" fill="#5cc3f2"/><path d="M108 30h30v60h-30z" fill="#4fd1bf" transform="rotate(7 120 60)"/><path d="M12 70h136v80H12z" fill="#ff8a2b"/><path d="M12 94h136v6H12zM12 122h136v6H12z" fill="#c9590b"/><path d="M12 70h12v80H12zM136 70h12v80h-12z" fill="#e06d12"/><path d="M80 82l7 12h-4v20h-6V94h-4z" fill="#fff"/></symbol>
 <symbol id="i-kargo" viewBox="0 0 160 150"><path d="M14 48l22-24h88l22 24z" fill="#f0b985"/><path d="M14 48h132v102H14z" fill="#d9935a"/><path d="M118 48h28v102h-28z" fill="#bd7841"/><path d="M68 24h24l5 24v26H63V48z" fill="#ffe3b8"/><rect x="26" y="92" width="62" height="44" rx="4" fill="#fff"/><path d="M34 104h34M34 114h24M34 124h30" stroke="#17205a" stroke-width="4" stroke-linecap="round"/><path d="M116 88l20 34H96z" fill="#ff5038"/><path d="M116 99v11M116 116v.1" stroke="#fff" stroke-width="5" stroke-linecap="round"/></symbol>
+<symbol id="i-kavram" viewBox="0 0 160 150"><path d="M80 6l58 20v44c0 40-26 64-58 76-32-12-58-36-58-76V26z" fill="#2c4be0"/><path d="M80 6l58 20v44c0 40-26 64-58 76z" fill="#17308f"/><circle cx="80" cy="60" r="17" fill="#ffcb3d"/><path d="M73 70h14l6 34H67z" fill="#ffcb3d"/><path d="M80 43a17 17 0 0 1 0 34v27h13l-6-30a17 17 0 0 0-7-31z" fill="#f2a900"/></symbol>
+<symbol id="i-zararli" viewBox="0 0 160 150"><rect x="42" y="4" width="76" height="20" rx="6" fill="#17205a"/><path d="M36 30a8 8 0 0 1 8-6h72a8 8 0 0 1 8 6v108a12 12 0 0 1-12 12H48a12 12 0 0 1-12-12z" fill="#e3f6ff"/><path d="M96 24h20a8 8 0 0 1 8 6v108a12 12 0 0 1-12 12H96z" fill="#bfe3f5"/><path d="M58 74l-13-9M55 92H42M58 110l-13 9M102 74l13-9M105 92h13M102 110l13 9M71 62l-7-13M89 62l7-13" stroke="#17205a" stroke-width="5" stroke-linecap="round"/><ellipse cx="80" cy="93" rx="25" ry="31" fill="#ff5038"/><path d="M80 62a25 31 0 0 1 0 62z" fill="#d93a24"/><path d="M58 78q22 10 44 0" fill="none" stroke="#17205a" stroke-width="4"/><circle cx="70" cy="98" r="5" fill="#17205a"/><circle cx="91" cy="104" r="5" fill="#17205a"/></symbol>
+<symbol id="i-iz" viewBox="0 0 160 150"><path d="M58 26l10-14h26l10 14h32a10 10 0 0 1 10 10v92a10 10 0 0 1-10 10H24a10 10 0 0 1-10-10V36a10 10 0 0 1 10-10z" fill="#ff8a2b"/><path d="M14 104h132v24a10 10 0 0 1-10 10H24a10 10 0 0 1-10-10z" fill="#d96a10"/><circle cx="80" cy="82" r="38" fill="#fff"/><circle cx="80" cy="82" r="30" fill="#17205a"/><path d="M80 62c-10 0-16 7-16 15 0 11 16 27 16 27s16-16 16-27c0-8-6-15-16-15z" fill="#ff5038"/><circle cx="80" cy="77" r="6" fill="#fff"/><rect x="118" y="38" width="16" height="10" rx="3" fill="#ffcb3d"/></symbol>
+<symbol id="i-sifre" viewBox="0 0 160 150"><path d="M48 70V46a32 32 0 0 1 64 0v24" fill="none" stroke="#17205a" stroke-width="14"/><rect x="26" y="66" width="108" height="80" rx="14" fill="#2c4be0"/><path d="M104 66h16a14 14 0 0 1 14 14v52a14 14 0 0 1-14 14h-16z" fill="#17308f"/><circle cx="58" cy="106" r="16" fill="none" stroke="#fff" stroke-width="9"/><path d="M74 106h44v14M102 106v11" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-dns" viewBox="0 0 160 150"><rect x="74" y="4" width="13" height="146" rx="4" fill="#17205a"/><path d="M30 16h92l22 18-22 18H30z" fill="#ff5038"/><path d="M30 34h114l-22 18H30z" fill="#d93a24"/><path d="M130 62H38L16 80l22 18h92z" fill="#fff"/><path d="M16 80h114v18H38z" fill="#cdd6ff"/><path d="M30 108h70l16 13-16 13H30z" fill="#2c4be0"/><path d="M44 34h52M52 80h56M44 121h40" stroke="#17205a" stroke-width="5" stroke-linecap="round"/></symbol>
+<symbol id="i-ag" viewBox="0 0 160 150"><path d="M10 40h140v106H10z" fill="#ff5038"/><path d="M10 93h140v53H10z" fill="#d93a24"/><path d="M10 66h140M10 93h140M10 120h140M56 40v26M104 40v26M32 66v27M80 66v27M128 66v27M56 93v27M104 93v27M32 120v26M128 120v26" stroke="#ffd2c9" stroke-width="5"/><path d="M58 146v-34a22 22 0 0 1 44 0v34z" fill="#17205a"/><path d="M80 40V14M80 14H44M80 14h36" stroke="#17205a" stroke-width="6"/><circle cx="80" cy="14" r="10" fill="#fff"/><circle cx="40" cy="14" r="10" fill="#2c4be0"/><circle cx="120" cy="14" r="10" fill="#1f9e8f"/></symbol>
+<symbol id="i-web" viewBox="0 0 160 150"><rect x="10" y="14" width="140" height="122" rx="12" fill="#fff"/><path d="M10 42V26a12 12 0 0 1 12-12h116a12 12 0 0 1 12 12v16z" fill="#17205a"/><circle cx="27" cy="28" r="5" fill="#ff5038"/><circle cx="43" cy="28" r="5" fill="#ffcb3d"/><circle cx="59" cy="28" r="5" fill="#1f9e8f"/><path d="M50 68L30 88l20 20M110 68l20 20-20 20" fill="none" stroke="#2c4be0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M92 42L74 74l16 10-20 52" fill="none" stroke="#ff5038" stroke-width="7" stroke-linejoin="round"/></symbol>
+<symbol id="i-sunucu" viewBox="0 0 160 150"><path d="M36 140h16v10H36zM108 140h16v10h-16z" fill="#17205a"/><rect x="24" y="4" width="112" height="138" rx="10" fill="#17205a"/><path d="M34 14h92v34H34zM34 56h92v34H34zM34 98h92v34H34z" fill="#8ea4ff"/><path d="M96 14h30v34H96zM96 56h30v34H96zM96 98h30v34H96z" fill="#5f79ee"/><path d="M44 26h36M44 36h36M44 68h36M44 78h36M44 110h36M44 120h36" stroke="#17205a" stroke-width="4" stroke-linecap="round"/><circle cx="111" cy="31" r="6" fill="#ffcb3d"/><circle cx="111" cy="73" r="6" fill="#ffcb3d"/><circle cx="111" cy="115" r="6" fill="#ff5038"/></symbol>
+<symbol id="i-olay" viewBox="0 0 160 150"><path d="M80 4v14M22 30l12 10M138 30l-12 10M8 78h15M152 78h-15" stroke="#ff8a2b" stroke-width="8" stroke-linecap="round"/><path d="M36 112V74a44 44 0 0 1 88 0v38z" fill="#ff5038"/><path d="M80 30a44 44 0 0 1 44 44v38H80z" fill="#d93a24"/><path d="M52 98V76a26 26 0 0 1 16-24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".75"/><rect x="20" y="110" width="120" height="36" rx="9" fill="#17205a"/><rect x="62" y="122" width="36" height="11" rx="5" fill="#ffcb3d"/></symbol>
+<symbol id="i-etik" viewBox="0 0 160 150"><path d="M80 16v118" stroke="#17205a" stroke-width="9"/><path d="M46 134h68v14H46z" fill="#17205a"/><path d="M24 36h112" stroke="#17205a" stroke-width="8" stroke-linecap="round"/><circle cx="80" cy="16" r="11" fill="#ff5038"/><path d="M30 38L10 88M30 38l20 50M130 38l-20 50M130 38l20 50" stroke="#17205a" stroke-width="3.5"/><path d="M4 86h52a26 24 0 0 1-52 0zM104 86h52a26 24 0 0 1-52 0z" fill="#2c4be0"/><path d="M30 110a26 24 0 0 0 26-24H30zM130 110a26 24 0 0 0 26-24h-26z" fill="#17308f"/></symbol>
 </defs></svg>
 
 <header><a class="logo" href="#ana"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><path d="M3 15L19 3l16 12v20H3z" fill="#ff5038"/><rect x="10" y="19" width="18" height="16" fill="#fff"/><path d="M10 24h18M10 29h18" stroke="#17205a" stroke-width="2"/></svg>Bilgi Deposu</a>
-<nav aria-label="Ana menü"><a href="#blog">Blog</a><a href="#quiz">Test</a><a href="#parola">Parola ölçer</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav></header>
+<nav aria-label="Ana menü"><a href="#blog">Konular</a><a href="#quiz">Test</a><a href="#parola">Parola ölçer</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav></header>
 
 <div id="ana">
 <section class="band" id="hero"><div class="two"><div class="txt">
 <h1>İnternette güvende kalmanın bilgisi bu depoda</h1>
-<p>Teknik bilgi gerekmez. Raftan bir konu seçin, birkaç dakikada okuyun ve öğrendiğinizi testte deneyin.</p>
-<div class="row"><a class="btn" href="#quiz">Teste başla</a><a class="btn alt" href="#parola">Parolamı ölç</a></div></div>
-<svg id="raf" viewBox="0 0 620 520" role="group" aria-label="Konu rafı"></svg></div></section>
+<p>Parola seçmekten sunucu korumaya, dört basamakta on altı konu. Hiç bilmiyorsanız üst raftan başlayın. Biliyorsanız size uygun basamağa geçin.</p>
+<div class="row"><a class="btn" href="#yazi-temel-kavramlar">İlk konudan başla</a><a class="btn alt" href="#quiz">Teste geç</a></div></div>
+<svg id="raf" viewBox="0 0 620 684" role="group" aria-label="Konu rafı, dört basamak"></svg></div></section>
 
-<style>#posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:28px}
-#posts a{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--soft);color:inherit;text-decoration:none}#posts svg{display:block;width:100%;height:170px;padding-top:22px}#posts div{padding:20px 22px 22px;flex:1;display:flex;flex-direction:column}#posts p{margin:0 0 12px}#posts span{font-weight:800;color:var(--link);margin-top:auto}#posts a:hover h3{text-decoration:underline;text-underline-offset:4px}</style>
-<section class="band" id="blog"><h2>Raftaki yazılar</h2><p>Günlük hayatta en sık karşılaşılan altı konu.</p><div id="posts"></div></section>
+<style>.sev{margin-top:44px}.sev>p{margin-bottom:18px}.kartlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:20px}
+.kartlar a{display:grid;grid-template-columns:130px minmax(0,1fr);border-radius:22px;overflow:hidden;background:var(--soft);color:inherit;text-decoration:none}.kartlar a>div:first-child{display:grid;place-items:center;padding:12px}.kartlar svg{display:block;width:100%;height:100px}.kartlar a>div+div{padding:18px 20px;display:flex;flex-direction:column}.kartlar h3{font-size:21px}.kartlar p{margin:0 0 10px;line-height:1.5}.kartlar span{font-weight:800;color:var(--link);margin-top:auto}.kartlar a:hover h3{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:480px){.kartlar a{grid-template-columns:92px minmax(0,1fr)}.kartlar svg{height:74px}}</style>
+<section class="band" id="blog"><h2>Basitten zora on altı konu</h2><p>Her basamak bir öncekinin üzerine kurulur. Her konuda örnekler, bir uygulama ve kendinizi sınayacağınız sorular var.</p><div id="posts"></div></section>
 
-<style>#quiz{background:var(--blue);color:#fff}#quiz .two{align-items:start}#kart{background:#fff;color:#17205a;border-radius:24px;padding:clamp(20px,3vw,34px)}#kart button.o{display:block;width:100%;min-height:52px;margin:0 0 10px;padding:11px 16px;text-align:start;border:2px solid #b9c4f5;border-radius:14px;background:#fff;color:#17205a;font:600 17px/1.4 Nunito,sans-serif;cursor:pointer}#kart button.o:enabled:hover{border-color:#2447d8;background:#eef1ff}#kart .ok{background:#c9f2ea!important;border-color:#157a6e!important}#kart .no{background:#ffdcd6!important;border-color:#d93a24!important}#izler{display:flex;gap:6px;margin:0 0 18px}#izler i{flex:1;height:9px;border-radius:9px;background:#dbe1fb}#acik{margin-top:16px}#skor{font:800 84px/1 "Baloo 2",sans-serif;margin:0}</style>
-<section class="band" id="quiz"><div class="two"><div><h2>Tuzağı fark edebilir misiniz?</h2><p>Sekiz kısa durum. Her cevaptan sonra doğrusunu ve nedenini görürsünüz. Cevaplarınız hiçbir yere gönderilmez.</p>
+<style>#quiz{background:var(--blue);color:#fff}#quiz .two{align-items:start}#kart{background:#fff;color:#17205a;border-radius:24px;padding:clamp(20px,3vw,34px)}#kart button.o{display:block;width:100%;min-height:52px;margin:0 0 10px;padding:11px 16px;text-align:start;border:2px solid #b9c4f5;border-radius:14px;background:#fff;color:#17205a;font:600 17px/1.4 Nunito,sans-serif;cursor:pointer}#kart button.o:enabled:hover{border-color:#2447d8;background:#eef1ff}#kart .ok{background:#c9f2ea!important;border-color:#157a6e!important}#kart .no{background:#ffdcd6!important;border-color:#d93a24!important}#izler{display:flex;gap:4px;margin:0 0 18px}#izler i{flex:1;height:9px;border-radius:9px;background:#dbe1fb}#acik{margin-top:16px}#skor{font:800 84px/1 "Baloo 2",sans-serif;margin:0}</style>
+<section class="band" id="quiz"><div class="two"><div><h2>Ne kadar öğrendiniz?</h2><p>On altı soru, kolaydan zora. Her cevaptan sonra doğrusunu ve nedenini görürsünüz. Cevaplarınız hiçbir yere gönderilmez.</p>
 <svg viewBox="0 0 160 150" width="240" height="225" style="max-width:60%" aria-hidden="true"><use href="#i-olta"/></svg></div><div id="kart"></div></div></section>
 
 <style>#parola{background:var(--soft)}#bar{height:22px;border-radius:22px;background:light-dark(#fff,#0c122e);overflow:hidden;margin:16px 0 12px}#bar i{display:block;height:100%;width:0;border-radius:22px;transition:width .25s}#sonuc{font:800 32px/1.1 "Baloo 2",sans-serif;margin:0 0 4px}.gir{display:flex;gap:8px}.gir .btn{flex:none;padding:8px 16px}#ipucu{padding-left:20px;margin:12px 0 0}#uretilen{display:block;font:600 19px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;margin:0 0 14px;min-height:27px}</style>
@@ -61,55 +72,446 @@ nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{color:inherit;font-weight:800;t
 
 <style>#hakkimizda{background:var(--red);color:#17205a}#hakkimizda li{margin-bottom:12px}#hakkimizda ul{margin:0;padding-left:20px;font-weight:600}</style>
 <section class="band" id="hakkimizda"><div class="two" style="align-items:start"><div><h2>Hakkımızda</h2><p style="font-size:20px;font-weight:600">Bilgi Deposu, siber güvenliği herkesin anlayacağı dilde anlatmak için kuruldu. Öğrenciler, ebeveynler, büyükler ve küçük işletmeler için yazıyoruz.</p></div>
-<div><h3>Nasıl yazıyoruz?</h3><ul><li>Korkutmadan anlatırız. Dolandırılmak kimsenin ayıbı değildir.</li><li>Her yazı bugün uygulanabilecek bir adımla biter.</li><li>Terim kullanırsak hemen yanında açıklarız.</li></ul></div></div></section>
+<div><h3>Nasıl yazıyoruz?</h3><ul><li>Korkutmadan anlatırız. Dolandırılmak kimsenin ayıbı değildir.</li><li>Her yazıda uygulama, sorular ve bugün atılacak bir adım vardır.</li><li>Konuları basitten zora sıralarız. Bir basamak, sonrakine hazırlar.</li><li>Terim kullanırsak hemen yanında açıklarız.</li></ul></div></div></section>
 
 <section class="band" id="iletisim"><div class="two" style="align-items:start"><form id="form"><h2>Bize yazın</h2><p>Bir konu önerin ya da aklınıza takılanı sorun.</p>
 <label for="ad">Adınız</label><input id="ad" autocomplete="name" required style="margin-bottom:16px"><label for="mesaj">Mesajınız</label><textarea id="mesaj" rows="5" required style="margin-bottom:16px"></textarea>
 <button class="btn">Mesajı kopyala</button><p id="durum" role="status" style="margin-top:12px"></p>
 <p>Kopyaladığınız mesajı şu adrese gönderin: <a href="mailto:ardaozgun@bilgideposu.online"><b>ardaozgun@bilgideposu.online</b></a></p></form>
-<div><h2>Dolandırıldıysanız</h2><ol style="padding-left:22px;margin:0"><li><b>Bankanızı arayın.</b> Numarayı kartınızın arkasından alın, kartı ve hesabı kapattırın.</li><li><b>Parolanızı değiştirin.</b> Aynı parolayı kullandığınız her hesapta yapın ve açık oturumları kapatın.</li><li><b>Kanıtları saklayın.</b> Mesajları silmeyin, ekran görüntüsü ve dekontları kaydedin.</li><li><b>Şikâyetçi olun.</b> En yakın polis merkezine veya savcılığa başvurun. Acil durumda 112’yi arayın.</li><li><b>Zararlı siteyi bildirin.</b> <a href="https://www.usom.gov.tr">USOM</a> zararlı bağlantı ihbarlarını alır.</li></ol></div></div></section>
+<div><h2>Dolandırıldıysanız</h2><ol style="padding-left:22px;margin:0"><li><b>Bankanızı arayın.</b> Numarayı kartınızın arkasından alın, kartı ve hesabı kapattırın.</li><li><b>Parolanızı değiştirin.</b> Aynı parolayı kullandığınız her hesapta yapın ve açık oturumları kapatın.</li><li><b>Kanıtları saklayın.</b> Mesajları silmeyin, ekran görüntüsü ve dekontları kaydedin.</li><li><b>Şikâyetçi olun.</b> En yakın polis merkezine veya savcılığa başvurun. Acil durumda 112’yi arayın.</li><li><b>Zararlı siteyi bildirin.</b> İhbar için <a href="https://siberguvenlik.gov.tr/ihbar">Siber Güvenlik Başkanlığı ihbar formunu</a> kullanın.</li></ol></div></div></section>
 </div>
 
-<style>#yazi{max-width:760px;margin:auto;padding:36px 16px 70px}#yazi h1{font-size:clamp(34px,5vw,48px)}#yazi h2{font-size:27px;margin-top:1.3em}#yazi li{margin-bottom:8px}#yazi .res{background:var(--sun);border-radius:24px;padding:28px 0 0;margin:18px 0 28px}#yazi .res svg{display:block;width:100%;height:210px}#yazi .bugun{background:var(--soft);border-radius:18px;padding:20px 22px;margin:28px 0}#yazi .bugun p{margin:0}</style>
+<style>#yazi{max-width:760px;margin:auto;padding:36px 16px 70px}#yazi h1{font-size:clamp(34px,5vw,48px)}#yazi h2{font-size:27px;margin-top:1.3em}#yazi li{margin-bottom:8px}#yazi h3{margin-top:0}#yazi .ust{font-weight:800;margin:0 0 10px}#yazi table{width:100%;border-collapse:collapse;margin:0 0 1.2em;font-size:16px;line-height:1.45}#yazi th,#yazi td{text-align:start;vertical-align:top;padding:10px 12px 10px 0;border-bottom:2px solid var(--soft)}#yazi th{font-weight:800}
+#yazi pre{overflow-x:auto;background:#17205a;color:#fff;border-radius:16px;padding:18px 20px;margin:0 0 1.2em;font:15px/1.6 ui-monospace,Consolas,monospace;tab-size:2}#yazi code{overflow-wrap:anywhere;font-family:ui-monospace,Consolas,monospace;font-size:.92em}#yazi blockquote{margin:0 0 1.2em;padding:18px 20px;border-radius:16px;background:var(--soft)}
+#yazi .kutu,#yazi .uyari{border-radius:18px;padding:20px 22px;margin:28px 0;max-width:none}#yazi .kutu{border:3px solid var(--soft)}#yazi .kutu>:last-child{margin-bottom:0}#yazi .uyari{background:#ffdcd6;color:#17205a;margin:0 0 1.2em}#yazi .liste{list-style:"☐  "}
+#yazi details{border-bottom:2px solid var(--soft)}#yazi summary{font-weight:800;padding:12px 0;min-height:48px;cursor:pointer}#yazi details p{margin:0 0 14px}#yazi .gec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:32px}#yazi .gec a{display:block;background:var(--soft);border-radius:16px;padding:16px 20px;font-weight:800;color:inherit;text-decoration:none}#yazi .gec a:hover{text-decoration:underline}#yazi .gec small{display:block;color:var(--link);font-size:14px}
+@media(max-width:600px){.stack thead{display:none}#yazi .stack tr{display:grid;padding-block:10px;border-bottom:2px solid var(--soft)}#yazi .stack td{display:flow-root;border:0;padding:3px 0 3px 8em}.stack td::before{content:attr(data-l);float:left;width:7.5em;margin-left:-8em;font-weight:800;font-size:14px}}#yazi .res{background:var(--sun);border-radius:24px;padding:28px 0 0;margin:18px 0 28px}#yazi .res svg{display:block;width:100%;height:210px}#yazi .bugun{background:var(--soft);border-radius:18px;padding:20px 22px;margin:28px 0}#yazi .bugun p{margin:0}</style>
 <article id="yazi" hidden></article>
 
 <style>footer{background:#17205a;color:#fff;padding:32px max(16px,calc(50vw - 590px));display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}footer .logo,footer a{color:#fff}footer p{margin:0}</style>
-<footer><a class="logo" href="#ana">Bilgi Deposu</a><p class="small">Buradaki bilgiler genel farkındalık içindir.</p><nav aria-label="Alt menü"><a href="#blog">Blog</a><a href="#quiz">Test</a><a href="#iletisim">İletişim</a></nav></footer>
+<footer><a class="logo" href="#ana">Bilgi Deposu</a><p class="small">Buradaki bilgiler genel farkındalık içindir.</p><nav aria-label="Alt menü"><a href="#blog">Konular</a><a href="#quiz">Test</a><a href="#iletisim">İletişim</a></nav></footer>
 
 <script>{
 const $=i=>document.getElementById(i);
+const SV=[['Temel','Hiçbir ön bilgi gerekmez. Hesaplarınızı koruyan ilk adımlar.'],['Günlük hayat','Temel basamağı bilmeniz yeterli. Alışveriş, ağ, cihaz ve dosyalar.'],['Orta','Bilgisayarı rahat kullananlar için. İşin arkasındaki teknik.'],['İleri','Ağ, Linux ve biraz kod bilgisi ister. Uygulama ve savunma.']];
+const KAY={csf:['NIST Siber Güvenlik Çerçevesi 2.0 (İngilizce)','https://www.nist.gov/cyberframework'],sgb:['Siber Güvenlik Başkanlığı ihbar formu','https://siberguvenlik.gov.tr/ihbar'],nist:['NIST SP 800-63B-4, parola ve doğrulama rehberi (İngilizce)','https://pages.nist.gov/800-63-4/sp800-63b/authenticators'],hibp:['Have I Been Pwned, e-posta sızıntı sorgusu (İngilizce)','https://haveibeenpwned.com'],mdn:['MDN Web Docs, web nasıl çalışır (İngilizce)','https://developer.mozilla.org'],ransom:['No More Ransom, ücretsiz çözücüler','https://www.nomoreransom.org'],kvkkhak:['KVKK, kanun kapsamındaki haklar','https://www.kvkk.gov.tr/Icerik/4192/Kanun-Kapsamindaki-Hak-ve-Yukumlulukler'],kvkkihlal:['KVKK, veri ihlali bildirimi','https://www.kvkk.gov.tr/Icerik/5362/Veri-Ihlali-Bildirimi'],owpass:['OWASP, parola saklama rehberi (İngilizce)','https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html'],owsql:['OWASP, SQL enjeksiyonunu önleme (İngilizce)','https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html'],ow10:['OWASP Top 10: 2025 (İngilizce)','https://owasp.org/Top10/2025/0x00_2025-Introduction/'],le:['Let’s Encrypt, ücretsiz sertifika otoritesi','https://letsencrypt.org'],ubuntu:['Ubuntu Server belgeleri (İngilizce)','https://documentation.ubuntu.com/server/'],n61:['NIST SP 800-61 Rev. 3, olay müdahalesi (İngilizce)','https://csrc.nist.gov/pubs/sp/800/61/r3/final'],mevzuat:['Mevzuat Bilgi Sistemi, Türk Ceza Kanunu','https://www.mevzuat.gov.tr'],juice:['OWASP Juice Shop (İngilizce)','https://owasp.org/www-project-juice-shop/'],ps:['PortSwigger Web Security Academy (İngilizce)','https://portswigger.net/web-security']};
 const P=[
-{id:'oltalama',ic:'olta',c:'#ff9dbd',et:'Oltalama',t:'Oltalama mesajını beş saniyede tanıyın',o:'Sahte mesajların ortak yanı sizi acele ettirmesidir. Nereye bakacağınızı bilin.',b:`<p>Oltalama, sizi tanıdığınız bir kurum gibi davranarak kandırmaya çalışan mesajdır. Banka, kargo, e-Devlet ya da patronunuz kılığında gelebilir. Amacı parolanızı, kart bilginizi veya onay kodunuzu almaktır.</p>
-<h2>Ele veren işaretler</h2><ul><li><b>Acele ettirir.</b> “Hesabınız 24 saat içinde kapanacak” gibi cümleler düşünmenizi engellemek içindir.</li><li><b>Adres tutmaz.</b> Gönderen adı bankadır ama e-posta adresi bambaşka bir alan adından gelir.</li><li><b>Bağlantı farklı yere gider.</b> Bilgisayarda üzerine gelin, telefonda basılı tutun ve gerçek adresi okuyun.</li><li><b>Gizli bilgi ister.</b> Hiçbir banka parolanızı veya SMS kodunuzu istemez.</li></ul>
-<h2>Adresi doğru okumak</h2><p>Önemli olan, ilk tek eğik çizgiden önceki son bölümdür. <code>banka.com.giris-onay.example</code> adresinin sahibi banka değil, <code>giris-onay.example</code> alan adıdır.</p><p>Düzgün Türkçe artık güven işareti değildir. Yapay zekâ araçlarıyla yazım hatasız sahte mesaj hazırlamak kolaylaştı.</p>`,a:'Bankanızın sitesini sık kullanılanlara ekleyin. Bundan sonra mesajdaki bağlantıdan değil, oradan girin.'},
-{id:'parolalar',ic:'kasa',c:'#ffcb3d',et:'Parolalar',t:'İyi parola karmaşık değil, uzun ve tektir',o:'Her ay değiştirmeyi bırakın. Uzunluk ve her hesaba ayrı parola daha çok işe yarar.',b:`<p><code>P@r0la1!</code> karmaşık görünür ama saldırganların ilk denediği kalıplardandır. Harf yerine benzer işaret koymak artık koruma sağlamaz.</p>
-<h2>Üç kural</h2><ul><li><b>Uzun olsun.</b> En az 15 karakter hedefleyin. Birbiriyle ilgisiz beş altı rastgele kelime hem uzun hem hatırlanabilirdir.</li><li><b>Tek olsun.</b> Bir site sızdırıldığında aynı parola diğer hesaplarınızda da denenir.</li><li><b>Sizi anlatmasın.</b> Doğum yılı, çocuk adı, takım ve plaka kolay bulunur.</li></ul>
-<h2>Hepsini nasıl hatırlayacağım?</h2><p>Hatırlamayacaksınız. Parola yöneticisi, tüm parolalarınızı şifreli saklayan uygulamadır. Siz yalnızca güçlü bir ana parola ezberlersiniz. Telefon ve tarayıcıların kendi parola yöneticileri de başlangıç için yeterlidir.</p>
-<h2>Ne zaman değiştirmeli?</h2><p>Takvime göre değil, sızıntı şüphesinde değiştirin. Sık zorunlu değişiklik insanları “Parola1, Parola2” gibi zayıf kalıplara iter. ABD standart kurumu NIST de düzenli değişiklik zorunluluğunu önermiyor.</p>`,a:'E-posta hesabınıza yeni ve benzersiz bir parola verin. Diğer hesapların sıfırlama bağlantıları oraya gelir.'},
-{id:'iki-adim',ic:'tel',c:'#7fd6ff',et:'İki adım',t:'İki adımlı doğrulama: ikinci kilidi takın',o:'Parolanız çalınsa bile hesabınıza girilmesini zorlaştıran en kolay ayar.',b:`<p>İki adımlı doğrulama, parolaya ek olarak ikinci bir kanıt ister. Parolayı ele geçiren kişi telefonunuz olmadan içeri giremez.</p>
-<h2>Seçenekler, güçlüden zayıfa</h2><ul><li><b>Geçiş anahtarı veya güvenlik anahtarı.</b> Parmak izi, yüz ya da küçük bir USB cihazıyla çalışır. Sahte sitede çalışmadığı için oltalamaya en dayanıklı yöntemdir.</li><li><b>Doğrulama uygulaması.</b> Telefonunuzda sürekli yenilenen kodlar üretir.</li><li><b>SMS kodu.</b> Hattınız başka karta taşınırsa çalınabilir. Yine de hiç olmamasından çok daha iyidir.</li></ul>
-<h2>Sık yapılan hatalar</h2><ul><li>Kodu telefonda birine okumak. Arayan kim olursa olsun kod paylaşılmaz.</li><li>Kendinizin başlatmadığı giriş bildirimine “Onayla” demek.</li><li>Yedek kodları saklamamak. Telefon kaybolduğunda hesaba yalnızca onlarla girebilirsiniz.</li></ul>`,a:'E-posta ve WhatsApp hesaplarınızda iki adımlı doğrulamayı açın, yedek kodları kâğıda yazıp saklayın.'},
-{id:'acik-wifi',ic:'wifi',c:'#ff8f6b',et:'Açık Wi-Fi',t:'Kafede Wi-Fi’a bağlanmadan önce',o:'Ortak ağlar eskisi kadar korkutucu değil, ama dikkat isteyen birkaç nokta var.',b:`<p>Bugün sitelerin çoğu HTTPS kullanır, yani bağlantınız şifrelidir. Aynı ağdaki biri parolanızı kolayca okuyamaz. Asıl risk sahte ağlar ve sahte giriş sayfalarıdır.</p>
-<h2>Bağlanırken</h2><ul><li>Ağın adını çalışana sorun. “Kafe_Ucretsiz” adını herkes kendi telefonuna verebilir.</li><li>Giriş sayfası e-posta parolanızı veya kartınızı istiyorsa çıkın.</li><li>Tarayıcı sertifika uyarısı verirse devam etmeyin.</li><li>Uygulama veya “güncelleme” kurmanızı isterse reddedin.</li></ul>
-<h2>Kilit simgesi neyi söyler?</h2><p>HTTPS yalnızca bağlantının şifreli olduğunu gösterir, sitenin dürüst olduğunu değil. Dolandırıcı siteler de HTTPS kullanır. Adresi yine okuyun.</p>
-<p>Bankacılık için en rahat yol mobil verinizi kullanmaktır.</p>`,a:'Telefonunuzda açık ağlara otomatik bağlanmayı kapatın ve eski ağları unutturun.'},
-{id:'yedekleme',ic:'yedek',c:'#b9a8ff',et:'Yedekleme',t:'Fotoğraflarınız yarın silinse ne kalır?',o:'3-2-1 kuralı, bozulan diske de fidye yazılımına da karşı çalışır.',b:`<p>Telefon suya düşer, disk bozulur, fidye yazılımı dosyaları kilitleyip para ister. Hepsinde sizi kurtaran şey önceden alınmış yedektir.</p>
+{id:'temel-kavramlar',s:1,ic:'kavram',c:'#ffcb3d',et:'Temel kavramlar',t:'Siber güvenlik neyi korur?',o:'Varlık, tehdit, açık ve risk. Bu dört kelime diğer bütün konuların anahtarıdır.',
+og:['Gizlilik, bütünlük ve erişilebilirliği ayırt etmek','Tehdit, açık ve risk arasındaki farkı söylemek','Kendi hesaplarınız için basit bir risk listesi çıkarmak'],
+b:`<p>Siber güvenlik yalnızca “hacker” engellemek değildir. Bilgisayarları, telefonları, hesapları ve bunların içindeki bilgiyi zarardan koruma işidir. Zarar bir saldırgandan da gelebilir, yere düşen bir diskten de.</p>
+<h2>Korunan üç şey</h2><p>Bir güvenlik olayını anlamanın en kolay yolu, üç özellikten hangisinin bozulduğunu sormaktır.</p>
+<table class="stack"><thead><tr><th>Özellik</th><th>Anlamı</th><th>Bozulursa</th></tr></thead><tbody>
+<tr><td><b>Gizlilik</b></td><td>Bilgiyi yalnızca yetkili kişiler görür.</td><td>Mesajlarınızı başkası okur.</td></tr>
+<tr><td><b>Bütünlük</b></td><td>Bilgi izinsiz değiştirilemez.</td><td>Sınav notu sistemde değiştirilir.</td></tr>
+<tr><td><b>Erişilebilirlik</b></td><td>Bilgi gerektiğinde kullanılabilir.</td><td>Okul sitesi kayıt günü çöker.</td></tr></tbody></table>
+<p>Bu üçlü bazen çatışır. Dosyanızı tek bir çevrimdışı diskte saklamak gizliliği artırır, ama disk bozulursa erişilebilirlik biter. Güvenlik, ikisi arasında bilinçli bir denge kurmaktır.</p>
+<h2>Dört temel kelime</h2><ul>
+<li><b>Varlık:</b> korumak istediğiniz şey. Örneğin e-posta hesabınız.</li>
+<li><b>Tehdit:</b> varlığa zarar verebilecek kişi veya olay. Örneğin parola çalan bir dolandırıcı.</li>
+<li><b>Açık (zafiyet):</b> tehdidin işini kolaylaştıran zayıflık. Örneğin her yerde aynı parolayı kullanmak.</li>
+<li><b>Risk:</b> bunun gerçekleşme olasılığı ile vereceği zararın birleşimi.</li></ul>
+<p>Evinizi düşünün. Bilgisayarınız varlık, hırsız tehdit, açık bırakılan pencere zafiyettir. Hırsızı yok edemezsiniz ama pencereyi kapatabilirsiniz. Siber güvenlikte de gücünüzün çoğu açıkları kapatmaya gider.</p>
+<h2>Riski puanlamak</h2><p>Olasılığa ve etkiye 1 ile 3 arasında puan verin, sonra çarpın. En yüksek sonuçtan başlayın.</p>
+<table><thead><tr><th>Durum</th><th>Olasılık</th><th>Etki</th><th>Risk</th></tr></thead><tbody>
+<tr><td>E-postada tekrar kullanılan parola</td><td>3</td><td>3</td><td><b>9</b></td></tr>
+<tr><td>Yedeksiz ödev klasörü</td><td>2</td><td>3</td><td><b>6</b></td></tr>
+<tr><td>Eski oyun hesabının çalınması</td><td>2</td><td>1</td><td><b>2</b></td></tr></tbody></table>
+<p>Puanlar kesin ölçüm değildir. Amaç, her şeye aynı anda koşmak yerine önce neyi düzelteceğinize karar vermektir.</p>
+<h2>Katmanlı savunma</h2><p>Hiçbir önlem tek başına yetmez. Güçlü parola oltalamayla çalınabilir, o zaman iki adımlı doğrulama devreye girer. O da aşılırsa giriş uyarısı sizi haberdar eder. Her katman, bir öncekinin kaçırdığını yakalar.</p>`,
+d:'Kullandığınız beş hesabı veya cihazı yazın. Her biri için olasılık ve etki puanı verip çarpın. Listenin ilk sırasındaki için tek bir önlem belirleyin.',
+q:[['Bir öğrenci, sistemdeki notunu izinsiz yükseltti. Hangi özellik bozuldu?','Bütünlük. Bilgi yetkisiz biçimde değiştirildi. Bunun için sisteme izinsiz girdiyse gizlilik de bozulmuş olabilir.'],['Güncellenmemiş bir telefon tehdit midir, açık mıdır?','Açıktır. Tehdit, bu eksikliği kullanabilecek kişi veya yazılımdır.']],
+a:'E-posta, banka ve telefonunuz için “bunu kaybedersem ne olur?” sorusunu yanıtlayın. En kötü cevabı veren, ilk koruyacağınız varlıktır.',k:['csf']},
+
+{id:'oltalama',s:1,ic:'olta',c:'#ff9dbd',et:'Oltalama',t:'Oltalama mesajını beş saniyede tanıyın',o:'Sahte mesajların ortak yanı sizi acele ettirmesidir. Nereye bakacağınızı bilin.',
+og:['Oltalama mesajındaki ikna yöntemlerini tanımak','Bir internet adresinin gerçek sahibini bulmak','Bağlantıya dokunduysanız ne yapacağınızı bilmek'],
+b:`<p>Oltalama, sizi tanıdığınız bir kurum veya kişi gibi davranarak kandırmaya çalışan mesajdır. Banka, kargo, e-Devlet, okul idaresi ya da bir arkadaşınız kılığında gelebilir. Amacı parolanızı, kart bilginizi veya onay kodunuzu almaktır.</p>
+<h2>Teknolojiyi değil, duyguyu hedef alır</h2><ul>
+<li><b>Korku:</b> “Hesabınız 24 saat içinde kapanacak.”</li>
+<li><b>Kazanç:</b> “Çekilişten telefon kazandınız.”</li>
+<li><b>Otorite:</b> “Ben müdürünüzüm, toplantıdayım, hemen hallet.”</li>
+<li><b>Merak:</b> “Bu fotoğraftaki sen misin?”</li>
+<li><b>Yardım isteği:</b> “Telefonum bozuldu, acil para lazım.”</li></ul>
+<p>Mesaj sizde güçlü bir duygu uyandırdıysa durun. Bu his, tek başına bir uyarı işaretidir.</p>
+<h2>Kanala göre türleri</h2><table class="stack"><thead><tr><th>Tür</th><th>Nasıl gelir?</th><th>Örnek</th></tr></thead><tbody>
+<tr><td><b>Toplu oltalama</b></td><td>Binlerce kişiye aynı e-posta</td><td>Sahte fatura</td></tr>
+<tr><td><b>Hedefli oltalama</b></td><td>Adınızı ve işinizi bilerek</td><td>Öğretmeninizin adıyla ödev dosyası</td></tr>
+<tr><td><b>SMS oltalaması</b></td><td>Kısa mesajla</td><td>Kargo ücreti</td></tr>
+<tr><td><b>Sesli oltalama</b></td><td>Telefon aramasıyla</td><td>Sahte savcı veya banka görevlisi</td></tr>
+<tr><td><b>Karekod oltalaması</b></td><td>Afiş veya e-postadaki karekodla</td><td>Orijinalin üstüne yapıştırılmış kod</td></tr></tbody></table>
+<h2>Adresi doğru okumak</h2><p>Önce <code>https://</code> ifadesinden sonraki ilk eğik çizgiyi bulun. Onun solunda kalan bölümün sonundaki ad, sitenin sahibidir.</p>
+<pre>https://ornekbanka.example.giris-onay.test/hesap
+        └─ süs, aldatmak için ─┘└ gerçek alan adı ┘</pre>
+<ul><li><code>sube.ornekbanka.example</code> ornekbanka.example sahibinindir.</li>
+<li><code>ornekbanka-giris.example</code> bambaşka bir alan adıdır. Tireyi herkes ekleyebilir.</li>
+<li><code>0rnekbanka.example</code> adresinde “o” harfi yerine sıfır vardır.</li></ul>
+<p>Türkiye’de alan adları <code>.com.tr</code> veya <code>.gov.tr</code> gibi iki parçalı bitebilir. Böyle adreslerde sahibi görmek için bir bölüm daha sola bakın: <code>sube.ornek.com.tr</code> için sahip <code>ornek.com.tr</code> adresidir.</p>
+<h2>Örnek mesajı inceleyelim</h2><blockquote>Sayın müşterimiz, hesabınızda şüpheli işlem saptandı. 2 saat içinde doğrulamazsanız hesabınız kalıcı olarak kapatılacaktır: ornekbanka-dogrula.example</blockquote>
+<ol><li>“Sayın müşterimiz” diyor, adınızı bilmiyor.</li><li>İki saatlik süre vererek acele ettiriyor.</li><li>Adres bankanın alan adı değil.</li><li>Doğrulamayı bankanın uygulamasında değil, bağlantıda istiyor.</li></ol>
+<p>Tersini de düşünün: adınızı bilmesi mesajı güvenilir yapmaz, çünkü sızan verilerde adlar da vardır. Düzgün Türkçe de kanıt değildir. Yapay zekâ araçlarıyla hatasız sahte mesaj yazmak kolaylaştı.</p>
+<h2>Bağlantıya dokunduysanız</h2><ol><li>Yalnızca açtıysanız sayfayı kapatın, hiçbir şey yazmayın ve indirmeyin.</li><li>Parola yazdıysanız gerçek siteye kendiniz girip parolayı değiştirin, açık oturumları kapatın.</li><li>Kart bilgisi yazdıysanız kartın arkasındaki numaradan bankanızı arayın.</li><li>Dosya açtıysanız cihazın internetini kesin ve güvenlik taraması yapın.</li></ol>`,
+d:'Gelen kutunuzdaki veya SMS’lerinizdeki üç mesajı seçin. Her biri için gönderen adresini, uyandırdığı duyguyu ve sizden istediği eylemi yazın. Bağlantılara dokunmayın.',
+q:[['destek.ornek.example.yardim.test adresinin sahibi kimdir?','yardim.test alan adının sahibi. Soldaki “ornek.example” yalnızca süstür.'],['Mesajda adınız ve soyadınız doğru yazıyor. Bu mesaj güvenilir midir?','Bu tek başına kanıt değildir. Adınız bir veri sızıntısından gelmiş olabilir. Kurumun kendi uygulamasından kontrol edin.']],
+a:'Bankanızın sitesini sık kullanılanlara ekleyin. Bundan sonra mesajdaki bağlantıdan değil, oradan girin.',k:['sgb']},
+
+{id:'parolalar',s:1,ic:'kasa',c:'#ffcb3d',et:'Parolalar',t:'İyi parola karmaşık değil, uzun ve tektir',o:'Her ay değiştirmeyi bırakın. Uzunluk ve her hesaba ayrı parola daha çok işe yarar.',
+og:['Uzunluğun neden karmaşıklıktan önemli olduğunu hesapla görmek','Parolaların hangi yollarla ele geçirildiğini bilmek','Parola yöneticisini güvenle kullanmaya başlamak'],
+b:`<p><code>P@r0la1!</code> karmaşık görünür ama saldırganların ilk denediği kalıplardandır. Parola kıran programlar “a yerine @, o yerine 0” gibi değişiklikleri kendiliğinden dener.</p>
+<h2>Parolalar nasıl ele geçirilir?</h2><ul>
+<li><b>Oltalama:</b> Parolayı siz sahte sayfaya yazarsınız. En güçlü parola bile burada korumaz.</li>
+<li><b>Sızan parolaları deneme:</b> Bir siteden sızan e-posta ve parola çifti, başka sitelerde otomatik denenir.</li>
+<li><b>Sözlük saldırısı:</b> Yaygın parolalar, isimler ve takımlar sırayla denenir.</li>
+<li><b>Kaba kuvvet:</b> Olası bütün birleşimler denenir. Kısa parolalarda işe yarar.</li></ul>
+<h2>Uzunluğun hesabı</h2><p>Olası parola sayısı, <b>karakter çeşidi üzeri uzunluk</b> ile bulunur. Aşağıdaki süreler, sızmış bir veritabanında saniyede 10 milyar deneme yapıldığını ve parolanın tamamen rastgele seçildiğini varsayar.</p>
+<table class="stack"><thead><tr><th>Rastgele parola</th><th>Hesap</th><th>Tümünü deneme süresi</th></tr></thead><tbody>
+<tr><td>8 rakam</td><td>10⁸</td><td>1 saniyeden kısa</td></tr>
+<tr><td>8 küçük harf</td><td>26⁸</td><td>Yaklaşık 21 saniye</td></tr>
+<tr><td>8 karakter, her tür</td><td>94⁸</td><td>Yaklaşık 7 gün</td></tr>
+<tr><td>12 karakter, her tür</td><td>94¹²</td><td>Yaklaşık 1,5 milyon yıl</td></tr>
+<tr><td>7776 kelimelik listeden 6 kelime</td><td>7776⁶</td><td>Yaklaşık 700 bin yıl</td></tr></tbody></table>
+<p>Kelimeleri kendiniz seçerseniz bu hesap geçerli olmaz, çünkü insanlar benzer kelimeler seçer. Zar atarak veya parola yöneticisinin üreticisiyle seçin.</p>
+<h2>Üç kural</h2><ul><li><b>Uzun olsun.</b> En az 15 karakter hedefleyin.</li><li><b>Tek olsun.</b> Her hesabın parolası ayrı olsun. Sonuna site adını eklemek ayrı parola sayılmaz.</li><li><b>Sizi anlatmasın.</b> Doğum yılı, isim, takım ve plaka kolay bulunur.</li></ul>
+<h2>Hepsini nasıl hatırlayacağım?</h2><p>Hatırlamayacaksınız. Parola yöneticisi, tüm parolalarınızı şifreli saklayan uygulamadır. Siz yalnızca güçlü bir ana parola ezberlersiniz. Bir yararı daha vardır: kayıtlı parolayı sahte adreste kendiliğinden doldurmaz. Doldurmuyorsa önce adresi kontrol edin.</p>
+<p>Ana parolayı kâğıda yazıp evde güvenli bir yerde saklamak kabul edilebilir. Yöneticinin kendisinde iki adımlı doğrulamayı da açın.</p>
+<h2>Ne zaman değiştirmeli?</h2><p>Takvime göre değil, sızıntı veya oltalama şüphesinde. Sık zorunlu değişiklik insanları “Parola1, Parola2” gibi kalıplara iter. ABD standart kurumu NIST’in 2025 tarihli rehberi de sitelere düzenli değişiklik ve “bir büyük harf, bir işaret” zorunluluğu koymamalarını söyler. Aynı rehber, parola tek başına kullanılıyorsa en az 15 karakter ister.</p>`,
+d:'Sayfadaki parola ölçere “ankara1234”, ardından rastgele beş altı kelime yazıp sonuçları karşılaştırın. Gerçek parolanızı yazmayın.',
+q:[['“Fatih2009!” büyük harf, rakam ve işaret içeriyor. Neden zayıftır?','İsim, yıl ve ünlem çok bilinen bir kalıptır. Sözlük saldırısı bunu tüm birleşimleri denemeden bulur.'],['Güçlü ama her yerde aynı olan parolanın sorunu nedir?','Tek bir sitenin sızdırılması bütün hesaplarınızı açar.']],
+a:'E-posta hesabınıza yeni ve benzersiz bir parola verin. Diğer hesapların sıfırlama bağlantıları oraya gelir.',k:['nist','hibp']},
+
+{id:'iki-adim',s:1,ic:'tel',c:'#7fd6ff',et:'İki adım',t:'İki adımlı doğrulama: ikinci kilidi takın',o:'Parolanız çalınsa bile hesabınıza girilmesini zorlaştıran en kolay ayar.',
+og:['Üç kanıt türünü ayırt etmek','Doğrulama yöntemlerini güçlüden zayıfa sıralamak','Telefon kaybına karşı önceden hazırlanmak'],
+b:`<p>İki adımlı doğrulama, parolaya ek olarak ikinci bir kanıt ister. Parolayı ele geçiren kişi, bu ikinci kanıt olmadan içeri giremez.</p>
+<h2>Kimliğinizi üç şeyle kanıtlarsınız</h2><ul><li><b>Bildiğiniz bir şey:</b> parola, PIN.</li><li><b>Sahip olduğunuz bir şey:</b> telefon, güvenlik anahtarı.</li><li><b>Olduğunuz bir şey:</b> parmak izi, yüz.</li></ul>
+<p>Güç, farklı türleri birleştirmekten gelir. Parola ve güvenlik sorusu iki ayrı adım gibi görünür, ama ikisi de “bildiğiniz bir şey”dir ve aynı sahte sayfada çalınabilir.</p>
+<h2>Yöntemlerin karşılaştırması</h2><table class="stack"><thead><tr><th>Yöntem</th><th>Nasıl çalışır?</th><th>Zayıf yanı</th></tr></thead><tbody>
+<tr><td><b>Geçiş anahtarı, güvenlik anahtarı</b></td><td>Cihazdaki gizli anahtar siteye imza atar. Sahte adreste çalışmaz.</td><td>Cihaz kaybına karşı ikinci anahtar gerekir.</td></tr>
+<tr><td><b>Doğrulama uygulaması</b></td><td>Genellikle 30 saniyede bir yeni kod üretir.</td><td>Kod sahte sayfaya yazılırsa çalınır.</td></tr>
+<tr><td><b>Onay bildirimi</b></td><td>Telefona “Siz misiniz?” sorusu gelir.</td><td>Bıkkınlıkla onaylanabilir.</td></tr>
+<tr><td><b>SMS kodu</b></td><td>Operatör üzerinden kod gelir.</td><td>Hat başka SIM karta taşınabilir.</td></tr></tbody></table>
+<p>SMS en zayıf seçenektir, yine de hiç olmamasından çok daha iyidir. Site yalnızca SMS sunuyorsa onu açın.</p>
+<h2>Kodlar internetsiz nasıl üretiliyor?</h2><p>Karekodu okuttuğunuzda uygulama ile site aynı gizli anahtarı paylaşır. İkisi de bu anahtarı ve o anki saati aynı işlemden geçirir, bu yüzden aynı koda ulaşır. Telefonun saati çok yanlışsa kodlar tutmaz. Kurulum karekodunun ekran görüntüsünü alan kişi de aynı kodları üretebilir, bu yüzden onu kimseyle paylaşmayın.</p>
+<h2>Saldırganlar nasıl aşmaya çalışır?</h2><ul><li><b>Kodu sizden ister.</b> Banka görevlisi, alıcı veya arkadaş gibi davranır. Kod kimseyle paylaşılmaz.</li><li><b>Bildirim yağdırır.</b> Gece yarısı onlarca istek gelir, susması için onaylamanızı bekler. Reddedin ve parolanızı değiştirin.</li><li><b>Araya girer.</b> Sahte sayfa, yazdığınız kodu anında gerçek siteye iletir. Geçiş anahtarı bunu engeller, çünkü adres tutmaz.</li><li><b>Oturumu çalar.</b> Zararlı yazılım, giriş yaptıktan sonra oluşan oturum çerezini kopyalar. Bu yüzden cihazınız da temiz olmalıdır.</li></ul>
+<h2>Telefon kaybolursa</h2><ol><li>Kurulumda verilen yedek kodları kâğıda yazıp telefondan ayrı yerde saklayın.</li><li>Mümkünse ikinci bir yöntem veya cihaz ekleyin.</li><li>Yeni telefona geçmeden önce doğrulama uygulamasını taşıyın, eskisini ondan sonra sıfırlayın.</li></ol>`,
+d:'Bir hesabınızın güvenlik ayarlarını açın. Hangi doğrulama yöntemlerini sunduğunu listeleyin ve tablodaki sıraya göre en güçlüsünü seçin.',
+q:[['Parola ve “ilk evcil hayvanınız” sorusu iki farklı kanıt türü müdür?','Hayır. İkisi de bildiğiniz bir şeydir.'],['Geçiş anahtarı oltalamaya neden dayanıklıdır?','Anahtar gerçek sitenin adresine bağlıdır. Sahte adres istediğinde cihaz geçerli bir imza vermez.']],
+a:'E-posta ve WhatsApp hesaplarınızda iki adımlı doğrulamayı açın, yedek bilgilerinizi telefondan ayrı yerde saklayın.',k:['nist']},
+
+{id:'kargo-sms',s:2,ic:'kargo',c:'#7fe0c8',et:'Kargo SMS',t:'“Kargonuz teslim edilemedi” tuzağı',o:'Küçük bir ücret isteyen o mesajın derdi ücret değil, kart bilginiz.',
+og:['Kart dolandırıcılığının adımlarını sırasıyla görmek','Alışverişte sahte satıcıyı ve sahte siteyi ayırt etmek','Bilgi kaptırınca doğru sırayla hareket etmek'],
+b:`<p>Mesaj, adresiniz eksik diye küçük bir ücret ister. Bağlantı, kargo firmasına benzeyen bir ödeme sayfası açar. Asıl amaç o küçük ücret değildir.</p>
+<h2>Dolandırıcılık adım adım</h2><ol>
+<li><b>Toplu gönderim.</b> Mesaj binlerce numaraya gider. Bir kısmı gerçekten kargo bekliyordur.</li>
+<li><b>Sahte sayfa.</b> Logo ve renkler kopyalanmıştır. Ad, adres ve telefon istenir.</li>
+<li><b>Kart bilgisi.</b> “29,90 TL teslimat ücreti” için numara, tarih ve güvenlik kodu alınır.</li>
+<li><b>Gerçek işlem.</b> Dolandırıcı bu bilgilerle başka yerde yüksek tutarlı alışveriş başlatır.</li>
+<li><b>Onay kodu.</b> Bankanın gönderdiği gerçek kod sahte sayfada istenir. Kod yazılınca para çıkar.</li></ol>
+<p>Zinciri kırmak için son fırsat beşinci adımdır. Banka SMS’inde çoğu zaman <b>tutar ve iş yeri adı</b> yazar. 29,90 TL yerine 14.500 TL görüyorsanız kodu girmeyin.</p>
+<h2>Doğru kontrol</h2><ul><li>Mesajdaki bağlantıya dokunmayın.</li><li>Takip numarasını alışveriş yaptığınız uygulamadan alın, firmanın kendi sitesinde sorgulayın.</li><li>Mesajın eski gerçek mesajlarla aynı sohbette görünmesine güvenmeyin. Gönderen adı taklit edilebilir.</li></ul>
+<h2>Aynı oyunun diğer yüzleri</h2><ul>
+<li><b>İkinci el satışta “güvenli ödeme” bağlantısı:</b> Alıcı, parayı almanız için kart bilginizi ister. Para almak için kart güvenlik kodu gerekmez.</li>
+<li><b>Sahte mağaza:</b> Fiyat piyasanın çok altındadır, yalnızca havale kabul eder.</li>
+<li><b>Geri ödeme araması:</b> “İadeniz var” diyerek telefona gelen kodu ister.</li>
+<li><b>Kapora:</b> Görmediğiniz ev, araç veya telefon için ön ödeme istenir.</li></ul>
+<h2>Yeni bir mağazayı tartmak</h2><table class="stack"><thead><tr><th>Bakılacak yer</th><th>İyi işaret</th><th>Kötü işaret</th></tr></thead><tbody>
+<tr><td>İletişim</td><td>Ticaret unvanı, adres, telefon</td><td>Yalnızca mesajlaşma numarası</td></tr>
+<tr><td>Ödeme</td><td>Kart ve bilinen ödeme kuruluşu</td><td>Kişi adına IBAN</td></tr>
+<tr><td>Yorumlar</td><td>Farklı sitelerde, farklı tarihlerde</td><td>Aynı gün yazılmış benzer övgüler</td></tr>
+<tr><td>İade</td><td>Açık koşullar</td><td>Koşul yok veya anlaşılmıyor</td></tr></tbody></table>
+<h2>Bilgileri girdiyseniz</h2><ol><li>Kartın arkasındaki numaradan bankanızı arayın, kartı kapattırın ve işleme itiraz edin.</li><li>Mesajın, sayfanın ve dekontun ekran görüntüsünü saklayın.</li><li>Polis merkezine veya savcılığa başvurun.</li><li>Sahte siteyi ihbar edin.</li></ol><p>Dakikalar önemlidir. Utanıp beklemek yalnızca dolandırıcıya zaman kazandırır.</p>`,
+d:'Bir alışveriş sitesi seçin ve tablodaki dört başlığa göre puanlayın. Unvan ve iade koşullarını kaç dakikada bulduğunuzu not edin.',
+q:[['Satış ilanınızdaki alıcı, parayı göndermek için kart numaranızı ve güvenlik kodunuzu istiyor. Neden şüphelenirsiniz?','Güvenlik kodu ödeme yapmak içindir. Para almak için IBAN yeterlidir.'],['Mesaj, kargo firmasının eski mesajlarıyla aynı sohbette. Gerçek midir?','Kesin değildir. Gönderen adı taklit edilirse telefon mesajı aynı sohbete ekleyebilir.']],
+a:'İnternet alışverişi için düşük limitli bir sanal kart açın. Çalınsa bile kayıp sınırlı kalır.',k:['sgb']},
+
+{id:'acik-wifi',s:2,ic:'wifi',c:'#ff8f6b',et:'Açık Wi-Fi',t:'Kafede Wi-Fi’a bağlanmadan önce',o:'Ortak ağlar eskisi kadar korkutucu değil, ama dikkat isteyen birkaç nokta var.',
+og:['Aynı ağdaki birinin neyi görüp neyi göremediğini bilmek','Sahte ağ saldırısını anlamak','VPN’in neye yarayıp neye yaramadığını ayırt etmek'],
+b:`<p>Bugün sitelerin çoğu HTTPS kullanır, yani tarayıcınız ile site arasındaki bağlantı şifrelidir. Aynı ağdaki biri parolanızı kolayca okuyamaz. Asıl risk sahte ağlar ve sahte giriş sayfalarıdır.</p>
+<h2>Aynı ağdaki biri neyi görür?</h2><table class="stack"><thead><tr><th>Bilgi</th><th>HTTP sitede</th><th>HTTPS sitede</th></tr></thead><tbody>
+<tr><td>Hangi siteye girdiğiniz</td><td>Görür</td><td>Çoğu zaman alan adını görür</td></tr>
+<tr><td>Hangi sayfayı açtığınız</td><td>Görür</td><td>Göremez</td></tr>
+<tr><td>Yazdığınız parola</td><td>Görür</td><td>Göremez</td></tr>
+<tr><td>Sayfanın içeriği</td><td>Görür, değiştirebilir</td><td>Göremez, fark edilmeden değiştiremez</td></tr></tbody></table>
+<h2>Sahte ağ nasıl çalışır?</h2><p>Bir ağın adını herkes istediği gibi koyabilir. Saldırgan “Kafe_Misafir” adıyla kendi ağını açar. Telefonunuz daha önce aynı adlı şifresiz bir ağa bağlandıysa kendiliğinden bağlanabilir. Saldırgan artık trafiğin geçtiği noktadadır.</p><p>HTTPS bu durumda da içeriği korur. Bu yüzden saldırgan genellikle sizi kandırmayı dener: sahte bir “Wi-Fi’a giriş” sayfası açıp e-posta parolanızı ister veya bir “güncelleme” indirtir.</p>
+<h2>Bağlanırken</h2><ul><li>Ağın tam adını çalışana sorun.</li><li>Giriş sayfası e-posta parolanızı veya kartınızı istiyorsa çıkın.</li><li>Tarayıcı sertifika uyarısı verirse devam etmeyin.</li><li>Uygulama, profil veya sertifika kurmanızı isterse reddedin.</li><li>Bilgisayarda ağı “ortak” olarak işaretleyin. Böylece dosya paylaşımı kapanır.</li><li>İşiniz bitince ağı unutturun.</li></ul>
+<h2>Kilit simgesi neyi söyler?</h2><p>HTTPS bağlantının şifreli olduğunu gösterir, sitenin dürüst olduğunu değil. Dolandırıcı siteler de HTTPS kullanır. Adresi yine okuyun.</p>
+<h2>VPN gerekli mi?</h2><p>VPN, trafiğinizi cihazınızdan VPN sunucusuna kadar şifreler. Kafedeki ağ sahibi gezdiğiniz siteleri göremez, ama artık VPN şirketi görebilir. Yani güveni ortadan kaldırmaz, başka yere taşır.</p>
+<ul><li><b>İşe yarar:</b> güvenmediğiniz ağda gezinme bilgisini gizlemek, kurum ağına uzaktan bağlanmak.</li><li><b>İşe yaramaz:</b> oltalama, zararlı dosya, zayıf parola.</li><li><b>Dikkat:</b> geliri belirsiz ücretsiz VPN’ler verinizi satabilir.</li></ul>
+<p>Bankacılık için en rahat yol mobil verinizi kullanmaktır.</p>`,
+d:'Telefonunuzun kayıtlı Wi-Fi listesini açın. Kaç tanesi şifresiz? Artık kullanmadıklarınızı silin.',
+q:[['HTTPS sitede gezerken kafenin ağ yöneticisi yazdığınız mesajı okuyabilir mi?','Hayır. Çoğu zaman yalnızca hangi alan adına bağlandığınızı görebilir.'],['VPN kullanırken sahte banka sayfasına parola yazdınız. VPN korur mu?','Hayır. Parolayı doğrudan dolandırıcıya verdiniz. VPN yalnızca yolu şifreler.']],
+a:'Telefonunuzda açık ağlara otomatik bağlanmayı kapatın ve eski ağları unutturun.',k:['mdn']},
+
+{id:'zararli-yazilim',s:2,ic:'zararli',c:'#ffb27a',et:'Zararlı yazılım',t:'Zararlı yazılım cihaza nasıl girer?',o:'Virüs, truva atı, casus yazılım ve fidye yazılımı. Giriş kapılarını kapatınca çoğu dışarıda kalır.',
+og:['Zararlı yazılım türlerini davranışlarından tanımak','Güncellemenin neden en etkili önlemlerden biri olduğunu açıklamak','Şüpheli bir cihazda izlenecek adımları bilmek'],
+b:`<p>Zararlı yazılım, cihazınızda izniniz ve bilginiz dışında zarar veren programdır. Günlük dilde hepsine “virüs” denir, ama virüs yalnızca bir türüdür.</p>
+<h2>Başlıca türler</h2><table class="stack"><thead><tr><th>Tür</th><th>Ne yapar?</th><th>Ayırt edici yanı</th></tr></thead><tbody>
+<tr><td><b>Virüs</b></td><td>Dosyalara eklenip yayılır.</td><td>Çalışması için dosyanın açılması gerekir.</td></tr>
+<tr><td><b>Solucan</b></td><td>Ağ üzerinden kendiliğinden yayılır.</td><td>Kullanıcının bir şey yapmasına gerek kalmayabilir.</td></tr>
+<tr><td><b>Truva atı</b></td><td>Yararlı program gibi görünür.</td><td>Onu siz kurarsınız.</td></tr>
+<tr><td><b>Bilgi hırsızı</b></td><td>Kayıtlı parolaları ve oturumları gönderir.</td><td>Çoğu zaman belirti vermez.</td></tr>
+<tr><td><b>Fidye yazılımı</b></td><td>Dosyaları şifreler, para ister.</td><td>Ekranda ödeme notu bırakır.</td></tr></tbody></table>
+<h2>Giriş kapıları</h2><ul>
+<li><b>Korsan yazılım ve oyun hilesi.</b> “Antivirüsü kapatıp çalıştırın” diyen kurulum, size tuzağı kendi ağzıyla söyler.</li>
+<li><b>E-posta eki.</b> Makro açmanızı isteyen belge, parola korumalı arşiv, <code>fatura.pdf.exe</code> gibi çift uzantı.</li>
+<li><b>Sahte doğrulama sayfası.</b> “Robot değilim” demek için komut kopyalatıp çalıştırmanızı ister. Hiçbir gerçek doğrulama bunu istemez.</li>
+<li><b>Mağaza dışı uygulama.</b> Bağlantıyla gelen telefon uygulaması SMS’lerinizi okuyabilir.</li>
+<li><b>Tarayıcı eklentisi.</b> “Tüm sitelerdeki verileri oku” izni, yazdığınız her şeyi kapsayabilir.</li>
+<li><b>USB cihazı.</b> Bazıları klavye gibi davranıp takıldığı anda komut yazar.</li></ul>
+<h2>Güncelleme neden bu kadar önemli?</h2><p>Bir açık bulunduğunda üretici onu kapatan bir yama yayımlar. Yama yayımlandığında açığın nerede olduğu da anlaşılır. Güncellemeyen cihazlar, yeri bilinen bir açıkla kalır. Yama öncesinde kullanılan açıklara <b>sıfırıncı gün açığı</b> denir. Sıradan kullanıcı için çoğu tehlike bunlardan değil, aylar önce kapatılmış eski açıklardan gelir.</p>
+<h2>Antivirüs nasıl tanır?</h2><ul><li><b>İmza:</b> Bilinen zararlı dosyaların parmak izine bakar. Yeni türleri kaçırabilir.</li><li><b>Davranış:</b> Program kısa sürede yüzlerce dosyayı şifrelemeye başlarsa durdurur.</li></ul><p>Windows’un kendi koruması çoğu ev kullanıcısı için iyi bir başlangıçtır. Aynı anda iki antivirüs kurmak birbirlerini engellemelerine yol açabilir.</p>
+<h2>Cihazınızdan şüpheleniyorsanız</h2><ol><li>İnternetini kesin.</li><li>Güncel güvenlik yazılımıyla tam tarama yapın.</li><li>Parolalarınızı <b>başka, temiz bir cihazdan</b> değiştirin ve tüm oturumları kapatın.</li><li>Tanımadığınız program ve eklentileri kaldırın.</li><li>Sorun sürüyorsa cihazı sıfırlayın, dosyaları temiz yedekten geri yükleyin.</li></ol>`,
+d:'Tarayıcınızın eklentiler sayfasını açın. Her eklentinin iznini okuyun ve son bir ayda kullanmadıklarınızı kaldırın.',
+q:[['Oyun hilesi sandığınız program parolalarınızı çaldı. Bu hangi tür?','Yararlı göründüğü için truva atıdır, parolaları çaldığı için aynı zamanda bilgi hırsızıdır.'],['Parolaları neden şüpheli cihazdan değiştirmemelisiniz?','Zararlı yazılım hâlâ çalışıyorsa yeni parolanızı da kaydeder.']],
+a:'Telefonunuzun ve bilgisayarınızın otomatik güncellemesini açın, bekleyen güncellemeyi bu akşam kurun.',k:['ransom']},
+
+{id:'yedekleme',s:2,ic:'yedek',c:'#b9a8ff',et:'Yedekleme',t:'Fotoğraflarınız yarın silinse ne kalır?',o:'3-2-1 kuralı, bozulan diske de fidye yazılımına da karşı çalışır.',
+og:['3-2-1 kuralını kendi dosyalarınıza uygulamak','Tam, fark ve artımlı yedeği karşılaştırmak','Yedeğin gerçekten çalıştığını denemek'],
+b:`<p>Telefon suya düşer, disk bozulur, fidye yazılımı dosyaları kilitler. Hepsinde sizi kurtaran şey önceden alınmış yedektir.</p>
 <h2>3-2-1 kuralı</h2><ul><li><b>3 kopya:</b> asıl dosya ve iki yedek.</li><li><b>2 ayrı ortam:</b> örneğin bilgisayar ve harici disk.</li><li><b>1 kopya başka yerde:</b> bulutta ya da başka bir evde.</li></ul>
-<h2>Gözden kaçanlar</h2><ul><li>Harici diski sürekli takılı bırakmayın. Fidye yazılımı bağlı diskleri de şifreler.</li><li>Eşitleme, yedek değildir. Telefonda sildiğiniz fotoğraf buluttan da silinebilir.</li><li>Yedekten bir dosyayı geri yükleyip deneyin. Denenmemiş yedeğe güvenilmez.</li></ul>
-<p>Fidye ödemek dosyaların döneceğini garanti etmez.</p>`,a:'En değerli klasörünüzü harici diske kopyalayın ve diski çıkarın.'},
-{id:'kargo-sms',ic:'kargo',c:'#7fe0c8',et:'Kargo SMS',t:'“Kargonuz teslim edilemedi” tuzağı',o:'Küçük bir ücret isteyen o mesajın derdi ücret değil, kart bilginiz.',b:`<p>Mesaj, adresiniz eksik diye küçük bir ücret ister. Bağlantı, kargo firmasına benzeyen bir ödeme sayfası açar. Kart bilgisi ve ardından SMS kodu girildiğinde hesaptan çok daha büyük tutar çekilir.</p>
-<h2>Neden işe yarıyor?</h2><p>Çoğumuz sık sık kargo bekleriz. Mesaj binlerce kişiye gider ve bir kısmının gerçekten yolda paketi vardır.</p>
-<h2>Doğru kontrol</h2><ul><li>Mesajdaki bağlantıya dokunmayın.</li><li>Takip numarasını alışveriş yaptığınız uygulamadan alıp firmanın kendi sitesinde sorgulayın.</li><li>Onay SMS’indeki tutarı ve firma adını okumadan kodu girmeyin.</li></ul>
-<h2>Bilgileri girdiyseniz</h2><p>Hemen kartın arkasındaki numaradan bankanızı arayıp kartı kapattırın. Dakikalar önemlidir. Sonra ekran görüntülerini saklayıp şikâyetçi olun.</p>`,a:'İnternet alışverişi için düşük limitli bir sanal kart açın. Çalınsa bile kayıp sınırlı kalır.'}];
+<p>Her sayı ayrı bir kazaya karşıdır. İkinci ortam disk arızasını, başka yerdeki kopya yangın ve hırsızlığı karşılar.</p>
+<table class="stack"><thead><tr><th>Olay</th><th>Takılı harici disk</th><th>Çıkarılmış harici disk</th><th>Sürüm tutan bulut</th></tr></thead><tbody>
+<tr><td>Bilgisayar diski bozuldu</td><td>Kurtarır</td><td>Kurtarır</td><td>Kurtarır</td></tr>
+<tr><td>Fidye yazılımı</td><td>O da şifrelenebilir</td><td>Kurtarır</td><td>Eski sürümden kurtarır</td></tr>
+<tr><td>Evde yangın</td><td>Kurtarmaz</td><td>Evdeyse kurtarmaz</td><td>Kurtarır</td></tr></tbody></table>
+<h2>Eşitleme yedek değildir</h2><p>Eşitleme, iki yeri aynı tutar. Telefonda sildiğiniz fotoğraf buluttan da silinebilir, bozulan dosyanın bozuk hâli de kopyalanır. Yedekte ise geçmişe dönebilirsiniz. Kullandığınız hizmetin silinen dosyaları ve eski sürümleri kaç gün tuttuğunu öğrenin.</p>
+<h2>Üç yedekleme yöntemi</h2><p>Pazar günü tam yedek alındığını, sonra her gün yedeklendiğini düşünün. Perşembe sabahı disk bozuldu.</p>
+<table class="stack"><thead><tr><th>Yöntem</th><th>Her gün neyi kopyalar?</th><th>Geri yüklemek için gereken</th></tr></thead><tbody>
+<tr><td><b>Tam</b></td><td>Her şeyi</td><td>Çarşamba yedeği</td></tr>
+<tr><td><b>Fark</b></td><td>Pazardan beri değişenleri</td><td>Pazar ve çarşamba</td></tr>
+<tr><td><b>Artımlı</b></td><td>Bir önceki yedekten beri değişenleri</td><td>Pazar, pazartesi, salı, çarşamba</td></tr></tbody></table>
+<p>Artımlı yedek az yer kaplar ama zincirdeki bir halka bozulursa sonrası geri gelmez. Tam yedek en kolay döner ama en çok yeri kaplar.</p>
+<h2>Ne sıklıkta?</h2><p>Kendinize iki soru sorun. “En fazla kaç saatlik işi kaybetmeye razıyım?” sorusu yedekleme sıklığını belirler. “Ne kadar sürede geri dönmeliyim?” sorusu yöntemi belirler. Kurumlarda bunlara sırasıyla <b>RPO</b> ve <b>RTO</b> denir.</p>
+<h2>Gözden kaçanlar</h2><ul><li>Yedek diskini iş bitince çıkarın.</li><li>Taşınabilir diski şifreleyin. Kaybolursa içindekiler okunamaz.</li><li>Yedekten bir dosyayı geri yükleyip açın. Denenmemiş yedeğe güvenilmez.</li><li>Telefon rehberini ve doğrulama kodlarını da unutmayın.</li></ul>
+<p>Fidye ödemek dosyaların döneceğini garanti etmez. Önce uluslararası No More Ransom projesinde o tür için ücretsiz çözücü olup olmadığına bakın.</p>`,
+d:'Küçük bir deneme klasörü oluşturun, yedekleyin, aslını silin ve yedekten geri getirin. Kaç dakika sürdüğünü yazın.',
+q:[['Pazar tam, sonra her gün artımlı yedek var. Salı yedeği bozuk. Perşembe hangi güne dönebilirsiniz?','Pazartesiye. Artımlı zincir salıda kopar.'],['Bulutta otomatik eşitlenen klasör tek başına neden yetmez?','Silme ve bozulma da eşitlenir. Sürüm geçmişi yoksa geri dönemezsiniz.']],
+a:'En değerli klasörünüzü harici diske kopyalayın ve diski çıkarın.',k:['ransom']},
+{id:'dijital-iz',s:3,ic:'iz',c:'#9fd8ff',et:'Dijital iz',t:'İnternet sizin hakkınızda ne biliyor?',o:'Paylaştıklarınız, uygulama izinleri ve fotoğrafın içindeki görünmez bilgiler.',
+og:['Bilerek ve farkında olmadan bırakılan izi ayırmak','Parça bilgilerin nasıl birleştirildiğini görmek','Kişisel verilerinizle ilgili yasal haklarınızı bilmek'],
+b:`<p>Dijital iz, internette bıraktığınız bilgilerin tamamıdır. Tek tek zararsız görünen parçalar birleşince okulunuzu, evinizi ve alışkanlıklarınızı anlatabilir.</p>
+<h2>İki tür iz</h2><ul><li><b>Etkin iz:</b> bilerek bıraktıklarınız. Gönderi, yorum, profil fotoğrafı.</li><li><b>Edilgen iz:</b> siz fark etmeden toplananlar. Konum, IP adresi, çerezler, uygulamada geçirilen süre.</li></ul>
+<h2>Parçalar nasıl birleşir?</h2><p>Hayali bir öğrenciyi düşünelim. Herkese açık hesabında yalnızca şunlar var:</p><ol><li>Doğum günü pastası fotoğrafı, üstünde “16”. Doğum tarihi çıkar.</li><li>Forma ile çekilmiş bir fotoğraf. Okulu çıkar.</li><li>Her salı 18.00’de aynı spor salonundan paylaşım. Nerede olacağı bilinir.</li><li>Köpeğinin adıyla açılmış bir etiket. Güvenlik sorusunun cevabı olabilir.</li></ol><p>Hiçbiri tek başına sır değildir. Birlikte, hedefli oltalama veya takip için yeterli olabilir. Açık kaynaklardan bilgi toplamaya güvenlik dünyasında <b>OSINT</b> denir ve savunmacılar da kullanır.</p>
+<h2>Fotoğrafın görünmeyen kısmı</h2><p>Fotoğraf dosyaları <b>EXIF</b> denen ek bilgiler taşıyabilir: çekim zamanı, cihaz modeli ve konum. Birçok sosyal ağ bunları yayımlarken siler, ama dosyayı e-postayla veya “belge” olarak gönderirseniz kalabilir.</p>
+<pre>Çekim zamanı : 2026:05:12 08:14:09
+Cihaz        : Ornek Telefon X
+Enlem/Boylam : 39.9° K, 32.8° D</pre>
+<p>Arka plan da konuşur. Sokak tabelası, ekrandaki sekmeler, kargo etiketi veya biniş kartındaki barkod dosya bilgisinden daha çok şey anlatabilir.</p>
+<h2>Uygulama izinlerini tartmak</h2><p>Şu soruyu sorun: Bu izin olmadan uygulama işini yapabilir mi?</p>
+<table class="stack"><thead><tr><th>Uygulama</th><th>Makul izin</th><th>Şüpheli izin</th></tr></thead><tbody>
+<tr><td>Harita</td><td>Kullanırken konum</td><td>SMS</td></tr><tr><td>El feneri</td><td>Yok denecek kadar az</td><td>Rehber, konum</td></tr><tr><td>Fotoğraf düzenleme</td><td>Seçtiğiniz fotoğraflar</td><td>Mikrofon, arama kaydı</td></tr></tbody></table>
+<h2>Çerezler</h2><p>Birinci taraf çerezler, girdiğiniz sitenin sizi hatırlamasını sağlar. Üçüncü taraf çerezler başka bir şirketindir ve sizi siteler arasında izleyebilir. Gizli sekme yalnızca o cihazdaki geçmişi siler. Okulunuz, internet sağlayıcınız ve siteler bağlantınızı yine görebilir.</p>
+<h2>Yasal haklarınız</h2><p>6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 11. maddesine göre bir kuruma başvurup verinizin işlenip işlenmediğini öğrenebilir, amacını sorabilir, yanlışsa düzeltilmesini, şartları oluştuğunda silinmesini isteyebilirsiniz. Önce kuruma başvurulur. Sonuç alamazsanız Kişisel Verileri Koruma Kurulu’na şikâyet yolu açıktır.</p>
+<p>Bir arkadaşınızın fotoğrafı da onun verisidir. Paylaşmadan önce sorun.</p>`,
+d:'Adınızı tırnak içinde arayın, sonra kullanıcı adınızla tekrarlayın. Bulduğunuz bilgileri “kalsın” ve “kaldırılsın” diye ikiye ayırın. Bu çalışmayı yalnızca kendiniz için yapın.',
+q:[['Gizli sekmede gezerseniz okul ağı hangi sitelere girdiğinizi görebilir mi?','Evet, en azından alan adlarını görebilir. Gizli sekme yalnızca kendi cihazınızdaki kaydı azaltır.'],['Konumu kapalı bir fotoğraf yerinizi yine nasıl ele verebilir?','Arka plandaki tabela, bina, manzara veya ekran üzerinden.']],
+a:'Telefonunuzda konum izni “her zaman” olan uygulamaları bulun, gerekmeyenleri “kullanırken” yapın.',k:['kvkkhak']},
+
+{id:'sifreleme',s:3,ic:'sifre',c:'#ffd977',et:'Şifreleme',t:'Şifreleme, özet ve imza nasıl çalışır?',o:'Sezar şifresinden açık anahtara. Mesajı gizlemek ile değişmediğini kanıtlamak aynı şey değildir.',
+og:['Simetrik ve asimetrik şifrelemeyi karşılaştırmak','Şifreleme ile özet (hash) farkını açıklamak','Parolaların veritabanında nasıl saklanması gerektiğini bilmek'],
+b:`<p>Şifreleme, okunabilir bir metni yalnızca doğru anahtara sahip olanın geri açabileceği hâle getirir. Fikir çok eskidir.</p>
+<h2>Sezar şifresi ile başlayalım</h2><p>Her harf alfabede üç ileri kaydırılır. Türk alfabesinde 29 harf vardır.</p>
+<pre>Açık metin : B İ L G İ
+Anahtar    : 3
+Şifreli    : D L O I L</pre>
+<p>Burada <b>algoritma</b> “harfi kaydır”, <b>anahtar</b> ise 3’tür. Yalnızca 28 anlamlı anahtar olduğu için hepsi elle denenebilir. Harflerin sıklığı da değişmez, en çok geçen harf kendini belli eder.</p>
+<p>Modern algoritmalar bunu iki yönden düzeltir. AES-256’nın 2²⁵⁶ olası anahtarı vardır ve çıktısı rastgele görünür. Algoritma herkese açıktır, gizli olan yalnızca anahtardır. Bu yaklaşıma <b>Kerckhoffs ilkesi</b> denir. “Algoritmamız gizli, o yüzden güvenli” diyen ürüne kuşkuyla bakın.</p>
+<h2>Simetrik ve asimetrik şifreleme</h2><table class="stack"><thead><tr><th></th><th>Simetrik</th><th>Asimetrik</th></tr></thead><tbody>
+<tr><td><b>Anahtar</b></td><td>Kilitleyen ve açan aynı</td><td>Açık ve özel anahtar çifti</td></tr>
+<tr><td><b>Hız</b></td><td>Hızlı</td><td>Yavaş</td></tr>
+<tr><td><b>Sorunu</b></td><td>Anahtar karşıya nasıl ulaşacak?</td><td>Bu açık anahtar gerçekten onun mu?</td></tr>
+<tr><td><b>Örnek</b></td><td>AES, ChaCha20</td><td>RSA, eliptik eğri</td></tr></tbody></table>
+<p>Açık anahtarı, üstünde yalnızca atma deliği olan bir posta kutusu gibi düşünün. Herkes mektup atabilir, kutuyu yalnızca özel anahtarın sahibi açar. Gerçek sistemler ikisini birleştirir: asimetrik yöntemle ortak bir anahtar üzerinde anlaşılır, veri o simetrik anahtarla hızla şifrelenir.</p>
+<h2>Özet (hash) şifreleme değildir</h2><p>Özet fonksiyonu, her boyuttaki veriden sabit uzunlukta bir parmak izi üretir. Geri çevirmek için tasarlanmamıştır, anahtarı yoktur. Girdide tek harf değişse sonuç tamamen değişir:</p>
+<pre>SHA-256("bilgi") = 9f2fb4fd0fabc9cbf2072cf0…
+SHA-256("Bilgi") = abbbdafe41fa5b1beb4dfef5…</pre>
+<p>İndirdiğiniz dosyanın bozulmadığını, sitede yazan özetle karşılaştırarak anlayabilirsiniz.</p>
+<h2>Parolalar nasıl saklanmalı?</h2><ol><li><b>Düz metin:</b> Veritabanı sızarsa her şey biter.</li><li><b>Düz SHA-256:</b> Aynı parolanın özeti hep aynıdır ve çok hızlı hesaplanır. Saldırgan saniyede milyarlarca tahmin dener.</li><li><b>Tuz eklemek:</b> Her kullanıcıya rastgele bir ek değer verilir. Aynı parolalar farklı özet üretir, hazır tablolar işe yaramaz.</li><li><b>Yavaş ve tuzlu özet:</b> Doğru yol budur. OWASP ilk tercih olarak Argon2id önerir, bilerek yavaş ve bellek isteyen bir yöntemdir.</li></ol>
+<pre>// PHP: tuzu kendisi üretir ve sonucun içine yazar
+$ozet = password_hash($parola, PASSWORD_ARGON2ID);
+if (password_verify($girilen, $ozet)) { /* giriş */ }</pre>
+<p>Argon2id seçeneği PHP kurulumunda etkin olmalıdır.</p>
+<p>“Parolamı unuttum” dediğinizde size eski parolanızı gönderen site, onu geri okunabilir biçimde saklıyor demektir.</p>
+<h2>Dijital imza</h2><p>Gönderen, mesajın özetini özel anahtarıyla imzalar. Herkes açık anahtarla imzayı doğrular. Bu, mesajı gizlemez. Mesajın o anahtarın sahibinden geldiğini ve yolda değişmediğini gösterir.</p>
+<h2>Kodlama da şifreleme değildir</h2><p><code>QmlsZ2k=</code> gizemli görünür ama yalnızca “Bilgi” kelimesinin Base64 hâlidir. Anahtar gerektirmez, herkes çevirebilir.</p>`,
+d:'Bir arkadaşınıza Sezar şifresiyle kısa bir cümle yazın, anahtarı söylemeyin. Onun da tüm kaydırmaları deneyerek kaç dakikada çözdüğünü ölçün.',
+q:[['Yazılımın indirme sayfasında SHA-256 değeri var. Neyi kontrol edersiniz?','Dosyanın bütünlüğünü. Sayfanın kendisi ele geçirildiyse özet de değiştirilmiş olabilir, bu yüzden imza daha güçlüdür.'],['Ali, Ayşe’ye gizli mesaj gönderecek. Hangi anahtarla şifreler?','Ayşe’nin açık anahtarıyla. Yalnızca Ayşe’nin özel anahtarı açabilir.']],
+a:'Bilgisayarınızda disk şifrelemenin (BitLocker veya FileVault) açık olup olmadığına bakın ve kurtarma anahtarını ayrı yerde saklayın.',k:['owpass']},
+
+{id:'dns-https',s:3,ic:'dns',c:'#8fe3d3',et:'DNS ve HTTPS',t:'Adresi yazdığınız anda neler olur?',o:'DNS, TCP ve TLS. Bir sayfa açılırken geçen duraklar ve her durakta neyin ters gidebileceği.',
+og:['Bir sayfanın açılış adımlarını sırayla anlatmak','DNS kayıtlarını okumak','Sertifikanın neyi doğruladığını ve neyi doğrulamadığını bilmek'],
+b:`<p>Tarayıcıya <code>https://www.ornek.example/ders</code> yazdınız. Sayfa görünmeden önce arka planda birkaç durak geçilir. Her durağın kendi görevi ve kendi güvenlik sorusu vardır.</p>
+<h2>Beş durak</h2><ol>
+<li><b>DNS sorgusu.</b> Bilgisayarlar IP adresiyle konuşur. DNS, adı IP adresine çevirir: <code>www.ornek.example → 192.0.2.10</code>. Önce cihazın önbelleğine, sonra DNS sunucusuna sorulur.</li>
+<li><b>TCP bağlantısı.</b> Tarayıcı sunucunun 443 numaralı portuna bağlanır. Üç adımda el sıkışırlar: SYN, SYN-ACK, ACK.</li>
+<li><b>TLS el sıkışması.</b> Sunucu sertifikasını gösterir, tarayıcı doğrular. İki taraf, bu oturuma özel bir anahtar üzerinde anlaşır.</li>
+<li><b>HTTP isteği.</b> <code>GET /ders</code> artık şifreli gider.</li>
+<li><b>Yanıt.</b> Sunucu durum kodunu ve sayfayı gönderir. 200 tamam, 404 bulunamadı, 500 sunucu hatası demektir.</li></ol>
+<p>HTTP/3 kullanan sitelerde TCP yerine UDP üstünde çalışan QUIC vardır. Mantık aynıdır, ilk iki el sıkışma birleşir.</p>
+<h2>DNS kayıtları</h2><table class="stack"><thead><tr><th>Kayıt</th><th>Görevi</th><th>Örnek değer</th></tr></thead><tbody>
+<tr><td><b>A</b></td><td>Adı IPv4 adresine bağlar</td><td>192.0.2.10</td></tr><tr><td><b>AAAA</b></td><td>Adı IPv6 adresine bağlar</td><td>2001:db8::10</td></tr><tr><td><b>CNAME</b></td><td>Adı başka bir ada yönlendirir</td><td>ornek.example</td></tr><tr><td><b>MX</b></td><td>E-postayı alan sunucu</td><td>posta.ornek.example</td></tr><tr><td><b>TXT</b></td><td>Doğrulama ve e-posta güvenliği (SPF, DKIM, DMARC)</td><td>v=spf1 …</td></tr></tbody></table>
+<pre>nslookup ornek.example
+nslookup -type=MX ornek.example</pre>
+<h2>DNS tarafında ne ters gidebilir?</h2><ul><li><b>Sahte yanıt:</b> Ele geçirilmiş bir modem, sizi yanlış IP adresine yollar. HTTPS burada ikinci savunmadır: sahte sunucu geçerli sertifika gösteremez, tarayıcı uyarır.</li><li><b>İzleme:</b> Klasik DNS sorguları şifresizdir. DNS over HTTPS bunları şifreler.</li><li><b>Alan adının ele geçirilmesi:</b> Alan adı hesabının parolası çalınırsa saldırgan kayıtları değiştirir. Sitesi olan herkes bu hesapta iki adımlı doğrulama açmalıdır.</li></ul>
+<h2>Sertifika neyi kanıtlar?</h2><p>Sertifika, “bu açık anahtar bu alan adına aittir” diyen imzalı bir belgedir. İmzayı bir <b>sertifika otoritesi</b> atar. Tarayıcınız güvendiği otoritelerin listesini hazır taşır ve üç şeye bakar: adres tutuyor mu, süresi geçmiş mi, imza zinciri güvendiği bir otoriteye çıkıyor mu?</p>
+<p>Sertifika işletmenin dürüst olduğunu söylemez. <code>ornekbanka-giris.example</code> alan adını alan dolandırıcı da o ad için geçerli ve ücretsiz bir sertifika alabilir.</p>
+<h2>Hata iletilerini okumak</h2><table class="stack"><thead><tr><th>İleti</th><th>Olası neden</th><th>Ne yapmalı?</th></tr></thead><tbody>
+<tr><td>Sertifika süresi dolmuş</td><td>Site yenilemeyi unuttu veya cihaz saati yanlış</td><td>Saati kontrol edin, bilgi girmeyin</td></tr><tr><td>Ad uyuşmuyor</td><td>Yanlış yapılandırma veya araya girme</td><td>Çıkın</td></tr><tr><td>DNS adresi bulunamadı</td><td>Yazım hatası, DNS sorunu</td><td>Adresi ve bağlantıyı kontrol edin</td></tr></tbody></table>`,
+d:'Bir sitede tarayıcının geliştirici araçlarını (F12) açın, “Ağ” sekmesinde sayfayı yenileyin. İlk isteğin durum kodunu, süresini ve kaç ayrı alan adına bağlanıldığını yazın.',
+q:[['DNS kaydı değiştirildi ve banka adresi sahte sunucuya gidiyor. Tarayıcı neden uyarır?','Sahte sunucu, bankanın alan adı için geçerli bir sertifika gösteremez.'],['Sayfa 404 veriyor. DNS çalışıyor mu?','Evet. 404 yanıtını sunucu verir, yani ad çözülmüş ve bağlantı kurulmuştur.']],
+a:'Modeminizin yönetim parolasını değiştirin. DNS ayarınızı değiştirebilecek kapı orasıdır.',k:['mdn','le']},
+
+{id:'ag-guvenligi',s:3,ic:'ag',c:'#c3b5ff',et:'Ağ güvenliği',t:'Ağı bölmek, süzmek ve izlemek',o:'Portlar, güvenlik duvarı kuralları ve VLAN. Bir cihaz ele geçirilse bile saldırganın ilerlemesini zorlaştırın.',
+og:['Yaygın portları ve hizmetleri eşleştirmek','Güvenlik duvarı kurallarını sırayla okumak','Ağı bölmenin neden zarar azalttığını açıklamak'],
+b:`<p>IP adresini bir binanın adresi, portu da kapı numarası gibi düşünün. Her hizmet bir kapıda bekler. Ağ güvenliği üç soruya cevap verir: Hangi kapılar açık? Kim, hangi kapıya gidebilir? Olan biteni kim izliyor?</p>
+<h2>Bilmeniz gereken portlar</h2><table class="stack"><thead><tr><th>Port</th><th>Hizmet</th><th>Not</th></tr></thead><tbody>
+<tr><td><b>22</b></td><td>SSH</td><td>Yönetim için. Anahtarla giriş kullanın.</td></tr><tr><td><b>53</b></td><td>DNS</td><td>Ad çözme.</td></tr><tr><td><b>80 / 443</b></td><td>HTTP / HTTPS</td><td>80, 443’e yönlendirilmeli.</td></tr><tr><td><b>445</b></td><td>SMB dosya paylaşımı</td><td>İnternete açılmamalı.</td></tr><tr><td><b>3389</b></td><td>Uzak Masaüstü</td><td>İnternete doğrudan açılmamalı.</td></tr><tr><td><b>3306</b></td><td>MySQL</td><td>Yalnızca uygulama sunucusu erişmeli.</td></tr></tbody></table>
+<h2>Güvenlik duvarı kuralı okumak</h2><p>Birçok güvenlik duvarı kuralları yukarıdan aşağıya dener ve ilk uyan kuralı uygular. Son kural, geri kalan her şeyi reddetmelidir. Buna <b>varsayılan ret</b> denir.</p>
+<table class="stack"><thead><tr><th>Sıra</th><th>Kaynak</th><th>Hedef</th><th>Port</th><th>Karar</th></tr></thead><tbody>
+<tr><td>1</td><td>Her yer</td><td>Web sunucusu</td><td>443</td><td>İzin</td></tr><tr><td>2</td><td>192.168.50.0/24 (yönetim)</td><td>Web sunucusu</td><td>22</td><td>İzin</td></tr><tr><td>3</td><td>Web sunucusu</td><td>Veritabanı</td><td>3306</td><td>İzin</td></tr><tr><td>4</td><td>Her yer</td><td>Her yer</td><td>Tümü</td><td><b>Ret</b></td></tr></tbody></table>
+<p>4. kuralı en üste taşırsanız hiçbir şey çalışmaz. “Her yer → her yer izin” kuralını en üste koyarsanız altındakilerin hiçbir anlamı kalmaz.</p><p>Durum denetimli bir güvenlik duvarı, içeriden başlatılan bağlantının yanıtını tanır ve ayrı kural istemeden içeri alır.</p>
+<h2>Ağı bölmek</h2><p>Okulda herkes tek ağda olsa, zararlı yazılım bulaşan bir öğrenci bilgisayarı idarenin dosya sunucusuna doğrudan ulaşabilirdi. <b>VLAN</b>, aynı switch üzerindeki cihazları ayrı mantıksal ağlara böler.</p>
+<table class="stack"><thead><tr><th>VLAN</th><th>Ağ</th><th>Kimler var?</th><th>Nereye gidebilir?</th></tr></thead><tbody>
+<tr><td>10</td><td>192.168.10.0/24</td><td>Öğrenci laboratuvarı</td><td>İnternet</td></tr><tr><td>20</td><td>192.168.20.0/24</td><td>İdare</td><td>İnternet, dosya sunucusu</td></tr><tr><td>30</td><td>192.168.30.0/24</td><td>Misafir Wi-Fi</td><td>Yalnızca internet</td></tr><tr><td>50</td><td>192.168.50.0/24</td><td>Yönetim</td><td>Ağ cihazları</td></tr></tbody></table>
+<p>Her /24 ağda 254 kullanılabilir adres vardır. VLAN’lar arası geçiş bir yönlendirici veya 3. katman switch üzerinden olur. Erişim kurallarını (ACL) oraya koymazsanız ağlar yalnızca kâğıt üstünde ayrılmış olur.</p>
+<h2>Yerel ağdaki iki klasik saldırı</h2><ul><li><b>ARP sahteciliği:</b> Saldırgan “ağ geçidi benim” diyerek trafiği üstüne çeker. Önlemi: yönetilebilir switchlerde dinamik ARP denetimi ve uçtan uca HTTPS.</li><li><b>Sahte DHCP sunucusu:</b> Cihazlara yanlış ağ geçidi ve DNS dağıtır. Önlemi: DHCP snooping.</li></ul>
+<h2>Kablosuz ağ</h2><ul><li>WPA3 veya en az WPA2-AES kullanın. WEP ve ilk WPA artık güvenli değildir.</li><li>WPS’i kapatın.</li><li>Ağ adını gizlemek güvenlik sağlamaz, trafikten bulunabilir.</li><li>Kurumlarda herkesin ortak parolası yerine kişiye özel giriş (802.1X) tercih edilir.</li></ul>
+<h2>İzlemek</h2><p>Kural koymak yetmez. <b>IDS</b> şüpheli trafiği haber verir, <b>IPS</b> aynı zamanda engeller. Yanlış alarm veren bir IPS gerçek hizmeti de kesebilir, bu yüzden önce izleme modunda denenir.</p>`,
+d:'Kendi bilgisayarınızda <code>netstat -ano</code> (Windows) veya <code>ss -tuln</code> (Linux) çalıştırın. Dinleyen üç portu bulup hangi hizmete ait olduklarını araştırın. Yalnızca kendi cihazınızı inceleyin.',
+q:[['Tablodaki kurallara göre misafir ağından biri veritabanına 3306’dan ulaşabilir mi?','Hayır. İlk üç kurala uymaz, 4. kural reddeder.'],['VLAN kuruldu ama yönlendiricide ACL yok. Sonuç ne olur?','Yönlendirme açıksa ağlar birbirine ulaşmaya devam eder. Bölmenin güvenlik yararı büyük ölçüde kaybolur.']],
+a:'Evinizdeki modemde misafir ağını açın, akıllı televizyon ve benzeri cihazları oraya alın.',k:['csf']},
+
+{id:'web-aciklari',s:4,ic:'web',c:'#ffa79a',et:'Web açıkları',t:'Web uygulamaları nereden kırılır?',o:'SQL enjeksiyonu, XSS ve bozuk erişim denetimi. Hatalı kodu görün, düzeltin.',
+og:['Üç yaygın açığı kod üzerinde tanımak','Her birinin kalıcı düzeltmesini yazmak','OWASP Top 10 listesini yol haritası olarak kullanmak'],
+b:`<p>Web açıklarının çoğu tek bir hatadan doğar: kullanıcıdan gelen veriye güvenmek. Form alanı, adres çubuğu, çerez ve başlıkların hepsi kullanıcının elindedir. Tarayıcıdaki denetim kolaylık içindir, güvenlik denetimi sunucuda yapılır.</p>
+<p class="uyari"><b>Yalnızca kendi laboratuvarınızda deneyin.</b> İzinsiz bir sitede denemek suçtur, niyetiniz öğrenmek olsa bile.</p>
+<h2>1. SQL enjeksiyonu</h2><p>Kullanıcının yazdığı metin sorgunun parçası olursa, veri komuta dönüşebilir.</p>
+<pre>// HATALI: girdi sorguya yapıştırılıyor
+$sql = "SELECT * FROM ogrenci WHERE no = '" . $_GET['no'] . "'";
+
+// Girdi:   ' OR '1'='1
+// Oluşan:  SELECT * FROM ogrenci WHERE no = '' OR '1'='1'</pre>
+<p>Koşul her satır için doğru olur ve bütün tablo döner. Çözüm, tırnakları temizlemeye çalışmak değil, komut ile veriyi ayırmaktır:</p>
+<pre>// DOĞRU: parametreli sorgu
+$s = $db->prepare('SELECT ad, sinif FROM ogrenci WHERE no = ?');
+$s->execute([$_GET['no']]);</pre>
+<p>Artık girdi ne olursa olsun yalnızca bir değer olarak aranır. İkinci katman olarak uygulamanın veritabanı kullanıcısına yalnızca gereken yetkiyi verin.</p>
+<h2>2. Siteler arası betik çalıştırma (XSS)</h2><p>Kullanıcının yazdığı metin sayfaya olduğu gibi basılırsa, başka ziyaretçilerin tarayıcısında kod çalışabilir.</p>
+<pre>// HATALI
+echo "&lt;p&gt;" . $yorum . "&lt;/p&gt;";
+
+// Zararsız deneme girdisi:
+&lt;script&gt;alert('deneme')&lt;/script&gt;
+
+// DOĞRU: çıktıyı bulunduğu yere göre kaçışla
+echo "&lt;p&gt;" . htmlspecialchars($yorum, ENT_QUOTES, 'UTF-8') . "&lt;/p&gt;";</pre>
+<table class="stack"><thead><tr><th>Tür</th><th>Kod nerede durur?</th></tr></thead><tbody><tr><td><b>Kalıcı</b></td><td>Veritabanında. Sayfayı açan herkes etkilenir.</td></tr><tr><td><b>Yansıyan</b></td><td>Bağlantıda. Kurbanın bağlantıya tıklaması gerekir.</td></tr><tr><td><b>DOM tabanlı</b></td><td>Tarayıcıdaki JavaScript’in girdiyi güvensiz kullanmasında.</td></tr></tbody></table>
+<p>Ek katmanlar: JavaScript’te <code>innerHTML</code> yerine <code>textContent</code>, oturum çerezinde <code>HttpOnly</code> ve bir içerik güvenlik politikası (CSP).</p>
+<h2>3. Bozuk erişim denetimi</h2><p>Giriş yapmış olmak, her şeyi görmeye yetki vermez. Öğrenci <code>/karne?id=1041</code> adresini <code>id=1042</code> yapınca başkasının karnesi açılıyorsa sorun buradadır.</p>
+<pre>// HATALI: yalnızca giriş yapılmış mı diye bakıyor
+$s = $db->prepare('SELECT * FROM karne WHERE id = ?');
+$s->execute([$_GET['id']]);
+
+// DOĞRU: kaydın sahibini de denetliyor
+$s = $db->prepare('SELECT * FROM karne WHERE id = ? AND ogrenci_id = ?');
+$s->execute([$_GET['id'], $_SESSION['ogrenci_id']]);</pre>
+<p>Düğmeyi gizlemek denetim değildir. Denetim her istekte sunucuda yapılmalıdır.</p>
+<h2>OWASP Top 10 (2025)</h2><p>OWASP, en önemli web uygulaması risklerini düzenli olarak sıralar.</p><ol>
+<li>Bozuk erişim denetimi</li><li>Hatalı güvenlik yapılandırması</li><li>Yazılım tedarik zinciri sorunları</li><li>Şifreleme hataları</li><li>Enjeksiyon (XSS de bu başlıkta)</li><li>Güvensiz tasarım</li><li>Kimlik doğrulama hataları</li><li>Yazılım ve veri bütünlüğü hataları</li><li>Kayıt ve uyarı eksikleri</li><li>Beklenmeyen durumların yanlış ele alınması</li></ol>
+<h2>WordPress kullanıyorsanız</h2><p>Hazır sistemde açık çoğu zaman sizin kodunuzdan değil, eklentilerden gelir. Bu, listedeki tedarik zinciri maddesidir. Az eklenti kullanın, hepsini güncel tutun, kullanılmayanı yalnızca kapatmayın, silin. Korsan tema ve eklenti kurmayın.</p>`,
+d:'OWASP Juice Shop’u kendi bilgisayarınızda kurun. Bilerek açıklı hazırlanmış bir eğitim uygulamasıdır. İlk olarak gizli “skor tablosu” sayfasını bulun ve hangi hatayı kullandığınızı yazın.',
+q:[['Girdideki tek tırnakları silmek SQL enjeksiyonunu neden kalıcı olarak çözmez?','Tırnak gerektirmeyen alanlar ve farklı kodlamalar vardır. Parametreli sorgu, veriyi komuttan tamamen ayırır.'],['Yönetici düğmesi öğrenciye görünmüyor ama adresi yazınca sayfa açılıyor. Hangi açık?','Bozuk erişim denetimi. Yetki sunucuda denetlenmemiş.']],
+a:'Yazdığınız eski bir projede kullanıcı girdisini sorguya ekleyen satırı bulun ve parametreli sorguya çevirin.',k:['ow10','owsql','juice']},
+
+{id:'sunucu-sertlestirme',s:4,ic:'sunucu',c:'#9ec5ff',et:'Sunucu',t:'Bir sunucuyu yayına almadan önce sağlamlaştırın',o:'En az yetki, anahtarla SSH, güvenlik duvarı ve denetim listesi.',
+og:['Saldırı yüzeyini ölçmek ve küçültmek','SSH ve güvenlik duvarını kendinizi dışarıda bırakmadan ayarlamak','En az yetki ilkesini dosya izinlerine uygulamak'],
+b:`<p>Yeni kurulmuş bir sunucu internete açıldıktan kısa süre sonra otomatik taramalarla karşılaşır. Bunun için hedef seçilmiş olmanız gerekmez. Sertleştirme, gereksiz her şeyi kapatıp kalanı sıkılaştırmaktır.</p><p>Aşağıdaki örnekler Ubuntu Server içindir. Önce sanal makinede deneyin.</p>
+<h2>1. Envanter çıkarın</h2><p>Bilmediğiniz hizmeti koruyamazsınız.</p>
+<pre>ss -tulpn                              # dinleyen portlar
+systemctl list-units --type=service --state=running
+sudo apt update &amp;&amp; sudo apt upgrade    # güncellemeler</pre>
+<p>Her satır için sorun: Buna ihtiyacım var mı? Yoksa kapatın veya kaldırın.</p>
+<h2>2. Ayrı kullanıcı, en az yetki</h2><p>Günlük işte <code>root</code> kullanmayın. Her yöneticiye ayrı hesap açın. Böylece kayıtlarda kimin ne yaptığı görünür ve ayrılan kişinin erişimi tek tek kapatılır.</p>
+<pre>sudo adduser ayse
+sudo usermod -aG sudo ayse</pre>
+<h2>3. SSH’ı anahtarla kullanın</h2>
+<pre># Kendi bilgisayarınızda
+ssh-keygen -t ed25519
+ssh-copy-id ayse@192.0.2.10
+
+# Sunucuda: /etc/ssh/sshd_config.d/00-guvenlik.conf
+PermitRootLogin no
+PasswordAuthentication no
+
+# Yazım hatasını denetle, sonra yeniden yükle
+sudo sshd -t &amp;&amp; sudo systemctl reload ssh</pre>
+<p class="uyari"><b>Kendinizi dışarıda bırakmayın.</b> Anahtarla girişin çalıştığını görmeden parolayı kapatmayın. Mevcut oturumu açık tutup ikinci bir pencereden deneyin.</p>
+<p>Portu 22’den değiştirmek kayıtlardaki gürültüyü azaltır ama tek başına güvenlik sağlamaz.</p>
+<h2>4. Güvenlik duvarı</h2><pre>sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw allow OpenSSH
+sudo ufw allow 80,443/tcp
+sudo ufw enable</pre><p>Sıraya dikkat edin. SSH izni vermeden etkinleştirirseniz uzaktan erişimi kaybedebilirsiniz.</p>
+<h2>5. Dosya izinleri</h2><p>Linux’ta her dosyada sahip, grup ve diğerleri için ayrı izin vardır. Okuma 4, yazma 2, çalıştırma 1 sayılır ve toplanır.</p>
+<table class="stack"><thead><tr><th>İzin</th><th>Anlamı</th><th>Nerede?</th></tr></thead><tbody><tr><td><b>644</b></td><td>Sahip yazar, herkes okur</td><td>Web sayfaları</td></tr><tr><td><b>755</b></td><td>Sahip yazar, herkes girer</td><td>Klasörler</td></tr><tr><td><b>600</b></td><td>Yalnızca sahip okur ve yazar</td><td>Özel anahtar, parola içeren ayar dosyası</td></tr><tr><td><b>777</b></td><td>Herkes her şeyi yapar</td><td>Neredeyse hiçbir zaman</td></tr></tbody></table>
+<p>“İzin hatası aldım, 777 yaptım, düzeldi” cümlesi sorunu çözmez, saklar. Doğru soru şudur: Dosyanın sahibi kim, hangi hizmet erişmeli?</p>
+<h2>6. Otomatik güncelleme, kayıt, yedek</h2><ul><li>Güvenlik güncellemeleri için <code>unattended-upgrades</code> kurun.</li><li>Kayıtları sunucunun dışına da gönderin. İçeri giren saldırgan ilk olarak yerel kayıtları silebilir.</li><li>Yedeği sunucunun kendi hesabıyla silinemeyecek bir yerde tutun.</li></ul>
+<h2>Windows Server’da karşılıkları</h2><ul><li>Gereksiz rol ve özellikleri kaldırın, mümkünse Server Core kullanın.</li><li>Uzak Masaüstü’nü internete açmayın, VPN arkasına alın ve Ağ Düzeyinde Kimlik Doğrulama’yı açık tutun.</li><li>Yönetici hesabıyla e-posta okumayın, web’de gezinmeyin.</li><li>Ayarları tek tek değil, Grup İlkesi ile uygulayın.</li></ul>
+<h2>Yayın öncesi denetim listesi</h2><ul class="liste"><li>Tüm güncellemeler kurulu</li><li>Yalnızca gereken portlar açık</li><li>root ile ve parolayla SSH kapalı</li><li>Varsayılan parolalar değişmiş</li><li>Yedek alınmış ve geri yükleme denenmiş</li><li>Kayıtlar dışarıya akıyor, saat eşitlemesi (NTP) çalışıyor</li></ul>`,
+d:'Sanal makinede bir Ubuntu Server kurun. Sertleştirmeden önce ve sonra <code>ss -tulpn</code> çıktısını kaydedip karşılaştırın. Kaç satır azaldı?',
+q:[['Özel SSH anahtarının izni 644. Sorun nedir?','Sunucudaki diğer kullanıcılar okuyabilir. 600 olmalıdır. SSH istemcisi de böyle bir anahtarı kullanmayı reddeder.'],['640 izni ne demektir?','Sahip okur ve yazar (6), grup okur (4), diğerleri erişemez (0).']],
+a:'Sanal makinenizin anlık görüntüsünü (snapshot) alın ve SSH bölümünü baştan sona uygulayın.',k:['ubuntu','csf']},
+
+{id:'olay-mudahale',s:4,ic:'olay',c:'#ffc2d7',et:'Olay müdahalesi',t:'Saldırı oldu: ilk saatte ne yapılır?',o:'Kayıtları okuyun, zararı sınırlayın, kanıtı koruyun ve aynı olayın tekrarını önleyin.',
+og:['Bir kayıt dosyasından saldırının hikâyesini çıkarmak','Müdahale adımlarını doğru sıraya koymak','Olay sonrası raporu yazmak'],
+b:`<p>Her kurum er geç bir olay yaşar. Farkı yaratan, o gün ne yapılacağının önceden bilinmesidir. NIST’in 2025’te yenilediği olay müdahale rehberi (SP 800-61 Rev. 3) müdahaleyi ayrı bir iş olarak değil, sürekli risk yönetiminin parçası olarak ele alır.</p>
+<h2>Müdahale adımları</h2><ol><li><b>Hazırlık:</b> Sorumlular, telefon listesi, yedekler ve kayıtlar olaydan önce hazırdır.</li><li><b>Tespit ve analiz:</b> Gerçekten olay mı? Ne zaman başladı, neleri etkiledi?</li><li><b>Sınırlama:</b> Yayılmayı durdurun. Cihazı ağdan ayırın, hesabı kilitleyin.</li><li><b>Temizleme:</b> Zararlıyı ve giriş yolunu ortadan kaldırın.</li><li><b>Kurtarma:</b> Temiz yedekten dönün, bir süre yakından izleyin.</li><li><b>Ders çıkarma:</b> Neden oldu, ne değişecek?</li></ol>
+<p>Gerçekte adımlar iç içe geçer. Temizlerken yeni bir bulgu çıkarsa analize dönülür.</p>
+<h2>Kayıt okuma alıştırması</h2><p>Eğitim için hazırlanmış bir SSH kaydı:</p>
+<pre>02:13:41 Failed password for root from 203.0.113.45
+02:13:43 Failed password for admin from 203.0.113.45
+02:13:44 Failed password for yedek from 203.0.113.45
+   ... aynı adresten 312 deneme daha ...
+02:21:07 Accepted password for yedek from 203.0.113.45
+02:22:30 sudo: yedek : COMMAND=/usr/sbin/useradd destek2
+02:24:02 Accepted password for destek2 from 203.0.113.45</pre>
+<ol><li><b>02.13:</b> Tek adresten farklı kullanıcı adları deneniyor. Bu, parola tahmin saldırısıdır.</li><li><b>02.21:</b> <code>yedek</code> hesabı kırıldı. Zayıf parolası vardı ve SSH’a açıktı.</li><li><b>02.22:</b> Saldırgan yeni hesap açtı. <code>yedek</code> hesabının sudo yetkisi gereksizdi.</li><li><b>02.24:</b> Yeni hesapla girdi. Artık <code>yedek</code> parolasını değiştirmek tek başına yetmez.</li></ol>
+<p>Saldırganın kalıcı bir kapı bırakmasına <b>kalıcılık</b> denir. Yeni hesap, zamanlanmış görev ve eklenmiş SSH anahtarı ilk bakılacak yerlerdir.</p>
+<h2>Kendi kaydınızda aramak</h2><pre># En çok başarısız deneme yapan adresler
+sudo grep "Failed password" /var/log/auth.log \\
+  | grep -oE "from [0-9.]+" | sort | uniq -c | sort -rn | head
+
+# Başarılı girişler
+sudo grep "Accepted" /var/log/auth.log</pre><p>Windows’ta Olay Görüntüleyici’nin Güvenlik günlüğünde 4625 başarısız, 4624 başarılı oturum açmayı, 4720 yeni kullanıcı oluşturulmasını gösterir.</p>
+<h2>Kanıtı bozmayın</h2><ul><li>Cihazı hemen kapatmayın veya biçimlendirmeyin. Bellekteki bilgi kapanınca kaybolur. Önce ağdan ayırın.</li><li>Dosyaların şifrelendiğini o anda görüyorsanız öncelik zararı durdurmaktır, ağdan ayıramıyorsanız kapatın.</li><li>Diskin kopyasını alın, incelemeyi kopyada yapın ve SHA-256 özetini kaydedin.</li><li>Kim, ne zaman, ne yaptı? Hepsini saatiyle yazın.</li></ul>
+<h2>Kime haber verilir?</h2><table class="stack"><thead><tr><th>Durum</th><th>Nereye?</th></tr></thead><tbody><tr><td>Suç şüphesi</td><td>Savcılık veya polis</td></tr><tr><td>Kişisel veriler sızdı</td><td>Veri sorumlusu, öğrendikten sonra en geç 72 saat içinde Kişisel Verileri Koruma Kurulu’na bildirir. Etkilenen kişilere de makul olan en kısa sürede haber verir.</td></tr><tr><td>Zararlı site veya siber saldırı</td><td>Siber Güvenlik Başkanlığı ihbar formu</td></tr></tbody></table>
+<h2>Olay sonrası rapor</h2><p>Suçlu aramayan bir dille beş soruyu yanıtlayın: Ne oldu? Nasıl fark ettik? Ne işe yaradı? Ne gecikti? Kim, hangi tarihe kadar, neyi değiştirecek? Suçlanacağını düşünen kişi bir sonraki olayı gizler.</p>`,
+d:'Yukarıdaki kaydı kullanarak yarım sayfalık bir olay raporu yazın. Zaman çizelgesi, kök neden ve üç önlem içersin.',
+q:[['Örnekte yalnızca yedek hesabının parolasını değiştirdiniz. Neden yetmez?','Saldırgan destek2 hesabını oluşturdu ve oradan girmeye devam edebilir.'],['Bu saldırıyı baştan durduracak iki önlem nedir?','SSH’ta parolayla girişi kapatmak ve yedek hesabından sudo ile uzaktan giriş yetkisini almak.']],
+a:'Bir kâğıda “saldırı olursa” listesi yazın: aranacak üç kişi, bankanızın numarası ve yedeğinizin yeri.',k:['n61','kvkkihlal','sgb']},
+
+{id:'etik-kariyer',s:4,ic:'etik',c:'#ffe08a',et:'Etik ve hukuk',t:'Öğrendiğinizi yasal sınırlar içinde kullanın',o:'İzin, kapsam ve sorumlu bildirim. Aynı bilgiyi suçtan ayıran üç kelime.',
+og:['Yetkili test ile suç arasındaki farkı bilmek','Bulduğunuz açığı doğru biçimde bildirmek','Yasal çalışma ortamı ve kariyer yolu kurmak'],
+b:`<p>Güvenlik uzmanı ile saldırgan çoğu zaman aynı araçları kullanır. Aradaki fark yetenek değil, <b>izindir</b>. İzin yazılı olmalı, neyin ne zaman test edileceğini açıkça söylemelidir.</p>
+<h2>Türk Ceza Kanunu ne diyor?</h2><table class="stack"><thead><tr><th>Madde</th><th>Konusu</th><th>Günlük örnek</th></tr></thead><tbody>
+<tr><td><b>243</b></td><td>Bilişim sistemine izinsiz girmek veya orada kalmak</td><td>Açık bırakılmış hesaba girip bakmak</td></tr><tr><td><b>244</b></td><td>Sistemi engellemek, verileri bozmak veya değiştirmek</td><td>Okul sitesini çökertmek, not değiştirmek</td></tr><tr><td><b>245</b></td><td>Banka veya kredi kartını kötüye kullanmak</td><td>Başkasının kart bilgisiyle alışveriş</td></tr><tr><td><b>245/A</b></td><td>Bu suçlar için yapılmış yasak cihaz ve programlar</td><td>Çalıntı parola aracı satmak</td></tr></tbody></table>
+<p>“Bir şeyi bozmadım, yalnızca baktım” savunması 243. maddeyi ortadan kaldırmaz. On sekiz yaşından küçük olmak da sorumluluğu her zaman kaldırmaz. Bu bölüm genel bilgidir, hukuki danışmanlık değildir. Güncel metne mevzuat.gov.tr adresinden bakın.</p>
+<h2>Test etmeden önce üç soru</h2><ol><li><b>İzin:</b> Sistemin sahibinden yazılı izin aldım mı? Öğretmenin “deneyin” demesi, başkasının sunucusu için izin sayılmaz.</li><li><b>Kapsam:</b> Hangi adresler, hangi yöntemler, hangi saatler? Kapsam dışı her şey yasaktır.</li><li><b>Zarar:</b> Hizmet durursa veya kişisel veri görürsem ne yapacağım?</li></ol>
+<h2>Açık buldunuz, şimdi ne olacak?</h2><p>Diyelim ki bir siteyi olağan biçimde kullanırken başkasının bilgilerini gördünüz.</p><ol><li><b>Durun.</b> “Kaç kişiyi etkiliyor?” diye denemeyin. Kanıt için gereken en az bilgi yeterlidir.</li><li><b>Kaydedin.</b> Adres, saat, adımlar. Başkasının verisini saklamayın.</li><li><b>Kuruma bildirin.</b> Sitede güvenlik iletişim adresi veya <code>/.well-known/security.txt</code> dosyası olabilir.</li><li><b>Süre tanıyın.</b> Düzeltilmeden sosyal medyada paylaşmayın.</li><li><b>Karşılık şartı koymayın.</b> “Para verirseniz söylerim” demek, bildirimi şantaja çevirebilir.</li></ol>
+<blockquote>Merhaba, 12 Mayıs saat 14.20’de öğrenci panelinde kendi karnemi açarken adresteki numara değişince başka bir kayıt göründü. Bir kez gördüm, sayfayı kapattım, veri saklamadım. Adımlar aşağıdadır. Düzeltince haber verirseniz sevinirim.</blockquote>
+<h2>Ödül programları</h2><p>Bazı şirketler ödül programı (bug bounty) yürütür ve kuralları yayımlar. İzin yalnızca o kuralların içi için geçerlidir. Yaş koşulunu ve kapsamı önce okuyun.</p>
+<h2>Yasal çalışma alanları</h2><ul><li><b>Kendi laboratuvarınız:</b> Bir sanallaştırma programı ve internete kapalı sanal ağ üzerinde bilerek açıklı makineler.</li><li><b>Hazır eğitim uygulamaları:</b> OWASP Juice Shop, PortSwigger Web Security Academy.</li><li><b>CTF yarışmaları:</b> Bayrak bulmaya dayalı, izinli ve kurallı yarışmalar.</li></ul>
+<h2>Hangi yöne ilerleyebilirsiniz?</h2><table class="stack"><thead><tr><th>Alan</th><th>Günü nasıl geçer?</th><th>Bugünden çalışın</th></tr></thead><tbody><tr><td><b>Savunma (SOC)</b></td><td>Uyarı inceler, kayıt okur</td><td>Linux, ağ, kayıt analizi</td></tr><tr><td><b>Sızma testi</b></td><td>İzinli test yapar, rapor yazar</td><td>Web, betik yazma, Türkçe ve İngilizce rapor</td></tr><tr><td><b>Güvenli yazılım</b></td><td>Kod inceler, araç geliştirir</td><td>Programlama, parametreli sorgu, test</td></tr><tr><td><b>Yönetişim ve uyum</b></td><td>Politika yazar, risk değerlendirir</td><td>KVKK, risk puanlama, yazılı anlatım</td></tr></tbody></table>
+<p>Hepsinin ortak temeli ağ, işletim sistemi ve biraz programlamadır. Bu sitedeki basamaklar da o sırayı izler.</p>`,
+d:'Sınıf arkadaşınızla bir test sözleşmesi yazın. Bir taraf sanal makinesini açsın, diğeri test etsin. Kapsam, süre ve yasak yöntemler tek sayfaya sığsın.',
+q:[['Komşunuzun Wi-Fi parolası zayıf. Uyarmak için ağına girmek doğru mu?','Hayır. İzinsiz giriş, amacı iyi olsa da suç oluşturabilir. Girmeden, konuşarak uyarın.'],['Ödül programının kapsamında “www” var, “test” alt alanı yok. test alt alanında açık arayabilir misiniz?','Hayır. İzin yalnızca yazılı kapsam için geçerlidir.']],
+a:'Kendi laboratuvarınız için bir sanal makine kurun ve ağını internete kapalı olarak ayarlayın.',k:['mevzuat','juice','ps']}];
 const ic=i=>`<svg viewBox="0 0 160 150" aria-hidden="true"><use href="#i-${i}"/></svg>`;
-$('posts').innerHTML=P.map(p=>`<a href="#yazi-${p.id}"><div style="background:${p.c};padding:0;flex:none">${ic(p.ic)}</div><div><h3>${p.t}</h3><p>${p.o}</p><span>Yazıyı oku</span></div></a>`).join('');
-$('raf').innerHTML=`<path d="M0 520h620l-24-14H24z" fill="#17205a" opacity=".25"/>
+$('posts').innerHTML=SV.map(([ad,ac],n)=>`<section class="sev" id="basamak-${n+1}"><h3>${n+1}. basamak: ${ad}</h3><p>${ac}</p><div class="kartlar">${P.filter(p=>p.s===n+1).map(p=>`<a href="#yazi-${p.id}"><div style="background:${p.c}">${ic(p.ic)}</div><div><h3>${p.t}</h3><p>${p.o}</p><span>Konuyu aç</span></div></a>`).join('')}</div></section>`).join('');
+$('raf').innerHTML=`<path d="M0 684h620l-24-14H24z" fill="#17205a" opacity=".25"/>
 <g transform="translate(398 0)"><path d="M10 58C10 26 40 18 74 20c34 2 52 16 52 38z" fill="#ff8a2b"/><path d="M40 21l6 18M58 19l4 18M76 20l2 18" stroke="#c9590b" stroke-width="6" stroke-linecap="round"/><path d="M92 14l4-14 13 9h12l12-9 4 14c6 22-4 36-22 36S86 36 92 14z" fill="#ff9d45"/><path d="M101 24q5 5 10 0M119 24q5 5 10 0M112 33l3 3 3-3" fill="none" stroke="#17205a" stroke-width="3" stroke-linecap="round"/><path d="M12 52c-26 2-22 34-8 40" fill="none" stroke="#ff8a2b" stroke-width="13" stroke-linecap="round"/></g>
-<path d="M22 58h576v462H22z" fill="var(--rack)"/><path d="M40 76h540v170H40zM40 298h540v170H40z" fill="#17308f"/><path d="M40 76h540v16H40zM40 298h540v16H40z" fill="#102366"/>
-`+P.map((p,i)=>{const x=48+(i%3)*178,y=i<3?96:318;return`<a href="#yazi-${p.id}" aria-label="${p.t}"><ellipse cx="${x+84}" cy="${y+150}" rx="74" ry="7" fill="#0b194f"/><g class="it"><svg x="${x+4}" y="${y}" width="160" height="150" viewBox="0 0 160 150"><use href="#i-${p.ic}"/></svg></g><rect x="${x+14}" y="${y+156}" width="140" height="34" rx="8" fill="#fff"/><text x="${x+84}" y="${y+180}">${p.et}</text></a>`}).join('');
+<path d="M22 58h576v626H22z" fill="var(--rack)"/>
+`+SV.map(([ad],n)=>{const y=70+n*152;return`<path d="M40 ${y}h540v104H40z" fill="#dbe3ff"/><path d="M40 ${y}h540v10H40z" fill="#a9b9f5"/>`+P.filter(p=>p.s===n+1).map((p,i)=>`<a href="#yazi-${p.id}" aria-label="${p.t}"><rect x="${48+i*132}" y="${y}" width="128" height="104" fill="transparent"/><g class="it"><svg x="${60+i*132}" y="${y+7}" width="104" height="97" viewBox="0 0 160 150"><use href="#i-${p.ic}"/></svg></g></a>`).join('')+`<a href="#basamak-${n+1}"><rect x="170" y="${y+109}" width="280" height="36" rx="8" fill="#fff"/><text x="310" y="${y+135}">${n+1}. ${ad}</text></a>`}).join('');
 
 function route(first){const h=location.hash.slice(1),p=P.find(p=>'yazi-'+p.id===h);$('ana').hidden=!!p;$('yazi').hidden=!p;document.title=p?p.t:'Bilgi Deposu';
- if(p){const n=P[(P.indexOf(p)+1)%P.length];$('yazi').innerHTML=`<a href="#blog">Tüm yazılara dön</a><div class="res">${ic(p.ic)}</div><h1>${p.t}</h1>${p.b}<div class="bugun"><h3>Bugün yapın</h3><p>${p.a}</p></div><p>Sıradaki yazı: <a href="#yazi-${n.id}">${n.t}</a></p>`;scrollTo({top:0,behavior:'instant'})}
+ if(p){const i=P.indexOf(p),g=P[i-1],n=P[i+1],dk=Math.max(1,Math.round(p.b.replace(/<[^>]+>/g,' ').trim().split(/\s+/).length/120));$('yazi').innerHTML=`<a href="#basamak-${p.s}">Tüm konulara dön</a><div class="res" style="background:${p.c}">${ic(p.ic)}</div><p class="ust">${p.s}. basamak: ${SV[p.s-1][0]}, konu ${i+1}/${P.length}, yaklaşık ${dk} dakika</p><h1>${p.t}</h1><div class="kutu"><h3>Bu konunun sonunda</h3><ul>${p.og.map(x=>`<li>${x}</li>`).join('')}</ul></div>${p.b}<div class="kutu"><h3>Uygulama</h3><p>${p.d}</p></div><h2>Kendinizi sınayın</h2>${p.q.map(([s,c])=>`<details><summary>${s}</summary><p>${c}</p></details>`).join('')}<div class="bugun"><h3>Bugün yapın</h3><p>${p.a}</p></div><h2>Daha fazlası için</h2><ul>${p.k.map(k=>`<li><a href="${KAY[k][1]}">${KAY[k][0]}</a></li>`).join('')}</ul><nav class="gec" aria-label="Konular arası geçiş">${g?`<a href="#yazi-${g.id}"><small>Önceki konu</small>${g.t}</a>`:''}${n?`<a href="#yazi-${n.id}"><small>Sıradaki konu</small>${n.t}</a>`:`<a href="#quiz"><small>Konular bitti</small>Şimdi testi çözün</a>`}</nav>`;$('yazi').querySelectorAll('.stack').forEach(t=>{const b=[...t.tHead.rows[0].cells].map(c=>c.textContent);[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,j)=>c.dataset.l=b[j]))});scrollTo({top:0,behavior:'instant'})}
  else if(h==='ana'||(!h&&!first))scrollTo({top:0});else if(h&&$(h))$(h).scrollIntoView()}
 addEventListener('hashchange',()=>route());
 
@@ -121,11 +523,20 @@ const Q=[
 ['Tarayıcıda HTTPS olması neyi kanıtlar?',['Sitenin güvenilir olduğunu','Bağlantının şifreli olduğunu','Sitenin devlet onaylı olduğunu'],1,'Dolandırıcılar da HTTPS kullanır. Şifreli bağlantı, karşı tarafın dürüst olduğu anlamına gelmez.'],
 ['Otoparkta bir USB bellek buldunuz. Ne yaparsınız?',['Bilgisayarıma takmam, yetkiliye veririm','Sahibini bulmak için açarım','Önce virüs taraması yaparım'],0,'Bazı cihazlar takıldığı anda klavye gibi davranıp komut yazar. Tarama o ana yetişmez.'],
 ['Bir arkadaşınız WhatsApp’tan acil para istiyor. İlk adımınız ne olur?',['Tutar küçükse gönderirim','Aynı sohbetten “Sen misin?” diye sorarım','Onu telefonla arayıp sesini duyarım'],2,'Hesabı çalınmışsa sohbetteki cevabı dolandırıcı yazar. Bildiğiniz numaradan arayın, şüphede ortak bir anınızı sorun.'],
-['Telefonunuz güncelleme öneriyor. Ne zaman kurarsınız?',['Telefon yavaşlarsa','Kısa sürede, ayarlar menüsünden','Hiçbir zaman, çalışıyorsa dokunmam'],1,'Güncellemeler bilinen açıkları kapatır. Yalnızca ayarlardan kurun, internet sitesindeki “güncelle” düğmesinden değil.']];
+['Telefonunuz güncelleme öneriyor. Ne zaman kurarsınız?',['Telefon yavaşlarsa','Kısa sürede, ayarlar menüsünden','Hiçbir zaman, çalışıyorsa dokunmam'],1,'Güncellemeler bilinen açıkları kapatır. Yalnızca ayarlardan kurun, internet sitesindeki “güncelle” düğmesinden değil.'],
+['Pazar günü tam yedek, sonra her gün artımlı yedek aldınız. Salı yedeği bozuk çıktı. En son hangi güne dönebilirsiniz?',['Çarşambaya','Pazartesiye','Hiçbir güne'],1,'Artımlı yedekler zincir gibidir. Salı halkası kopunca pazar ve pazartesi yedekleri kalır.'],
+['Bir site “parolamı unuttum” dediğinizde eski parolanızı e-postayla gönderdi. Bu ne anlatır?',['Parolanız güçlüymüş','Site parolayı geri okunabilir biçimde saklıyor','Site çok güvenli bir özet kullanıyor'],1,'Doğru saklanan parola geri okunamaz. Site yalnızca yeni parola belirletebilmelidir.'],
+['Ali, yalnızca Ayşe’nin okuyabileceği bir mesaj göndermek istiyor. Mesajı hangi anahtarla şifreler?',['Kendi özel anahtarıyla','Ayşe’nin özel anahtarıyla','Ayşe’nin açık anahtarıyla'],2,'Açık anahtarla kilitleneni yalnızca eşi olan özel anahtar açar. Özel anahtar kimseyle paylaşılmaz.'],
+['DNS kaydı değiştirildi, banka adresi sahte bir sunucuya gidiyor. HTTPS size nasıl yardım eder?',['Sahte sunucu geçerli sertifika gösteremez, tarayıcı uyarır','DNS kaydını kendiliğinden düzeltir','Yardım etmez'],0,'Sertifika alan adına bağlıdır. Bu yüzden sertifika uyarısında devam etmemelisiniz.'],
+['Güvenlik duvarı kuralları yukarıdan aşağıya deneniyor. “Her şeyi reddet” kuralı nerede olmalı?',['En üstte','En altta','Yeri önemli değil'],1,'İlk uyan kural uygulanır. Ret kuralı en üstte olursa altındaki izinlere hiç sıra gelmez.'],
+['SQL enjeksiyonuna karşı kalıcı çözüm hangisidir?',['Girdideki tırnakları silmek','Formu JavaScript ile denetlemek','Parametreli sorgu kullanmak'],2,'Parametreli sorgu komut ile veriyi ayırır. Tarayıcıdaki denetim kolayca atlanabilir.'],
+['Kayıtta tek adresten 300 başarısız denemenin ardından “Accepted password for yedek” görüyorsunuz. İlk iş ne olmalı?',['Sunucuyu ağdan ayırıp kayıtları korumak','Diski hemen biçimlendirmek','Yalnızca yedek hesabının parolasını değiştirmek'],0,'Önce zararı sınırlayın ve kanıtı koruyun. Saldırgan başka bir hesap açmış olabilir, parola değiştirmek tek başına yetmez.'],
+['Bir sitede başkasının karnesini açan bir hata fark ettiniz. Doğru davranış hangisi?',['Kaç kayıt açıldığını görmek için denemeye devam etmek','Durmak, adımları yazıp kuruma bildirmek','Ekran görüntüsünü sosyal medyada paylaşmak'],1,'İzinsiz denemeye devam etmek suç oluşturabilir. En az bilgiyle durun ve düzeltilmesi için bildirin.']];
+const QS=i=>i<4?0:i<9?1:i<13?2:3;
 let ans=[],cur=0;
 function quiz(focus){const k=$('kart');
- if(cur>=Q.length){const s=ans.filter((a,i)=>a===Q[i][2]).length;k.innerHTML=`<h3 tabindex="-1">Sonucunuz</h3><p id="skor">${s}/${Q.length}</p><p>${s===8?'Hepsini fark ettiniz. Testi yakınlarınızla da deneyin.':s>=5?'İyi gidiyorsunuz. Kaçırdığınız konuları raftan okuyun.':'Bu tuzaklar gerçekten ikna edici. Raftaki yazılarla başlayıp yeniden deneyin.'}</p><div class="row"><button class="btn" id="tekrar">Yeniden dene</button><a class="btn" style="background:#17205a" href="#blog">Yazılara git</a></div>`;$('tekrar').onclick=()=>{ans=[];cur=0;quiz(1)}}
- else{const[q,o,d,w]=Q[cur],a=ans[cur],done=a!=null;k.innerHTML=`<div id="izler" aria-hidden="true">${Q.map((x,i)=>`<i style="background:${ans[i]==null?(i===cur?'#2447d8':''):ans[i]===x[2]?'#1f9e8f':'#ff5038'}"></i>`).join('')}</div><p class="small" style="margin:0 0 6px">Soru ${cur+1} / ${Q.length}</p><h3 tabindex="-1">${q}</h3>${o.map((t,i)=>`<button class="o ${done?(i===d?'ok':i===a?'no':''):''}" data-i="${i}" ${done?'disabled':''}>${t}</button>`).join('')}${done?`<div id="acik" role="status"><p><b>${a===d?'Doğru.':'Bu bir tuzaktı.'}</b> ${w}</p><button class="btn" id="ileri">${cur<Q.length-1?'Sonraki soru':'Sonucu gör'}</button></div>`:''}`;
+ if(cur>=Q.length){const s=ans.filter((a,i)=>a===Q[i][2]).length;k.innerHTML=`<h3 tabindex="-1">Sonucunuz</h3><p id="skor">${s}/${Q.length}</p><p>${s===Q.length?'Hepsini bildiniz. Testi yakınlarınızla da deneyin.':s>=10?'İyi gidiyorsunuz. Aşağıda eksik kalan basamakları görüp o konuları okuyun.':'İlk basamaktan başlayın, konuları okuyup yeniden deneyin.'}</p><p>${SV.map(([ad],n)=>{const l=Q.map((_,i)=>i).filter(i=>QS(i)===n);return`<b>${ad}:</b> ${l.filter(i=>ans[i]===Q[i][2]).length}/${l.length}`}).join('<br>')}</p><div class="row"><button class="btn" id="tekrar">Yeniden dene</button><a class="btn" style="background:#17205a" href="#blog">Konulara git</a></div>`;$('tekrar').onclick=()=>{ans=[];cur=0;quiz(1)}}
+ else{const[q,o,d,w]=Q[cur],a=ans[cur],done=a!=null;k.innerHTML=`<div id="izler" aria-hidden="true">${Q.map((x,i)=>`<i style="background:${ans[i]==null?(i===cur?'#2447d8':''):ans[i]===x[2]?'#1f9e8f':'#ff5038'}"></i>`).join('')}</div><p class="small" style="margin:0 0 6px">Soru ${cur+1} / ${Q.length}, ${SV[QS(cur)][0]}</p><h3 tabindex="-1">${q}</h3>${o.map((t,i)=>`<button class="o ${done?(i===d?'ok':i===a?'no':''):''}" data-i="${i}" ${done?'disabled':''}>${t}</button>`).join('')}${done?`<div id="acik" role="status"><p><b>${a===d?'Doğru.':'Doğru cevap bu değil.'}</b> ${w}</p><button class="btn" id="ileri">${cur<Q.length-1?'Sonraki soru':'Sonucu gör'}</button></div>`:''}`;
   k.querySelectorAll('.o').forEach(b=>b.onclick=()=>{ans[cur]=+b.dataset.i;quiz();$('ileri').focus({preventScroll:true})});if(done)$('ileri').onclick=()=>{cur++;quiz(1)}}
  if(focus)k.querySelector('h3').focus({preventScroll:true});save()}
 
