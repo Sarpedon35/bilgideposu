@@ -78,3 +78,4 @@ nav button{background:none;border:0;color:#fff;font:600 17px "Sofia Sans",sans-s
 .row .acts{align-items:start}.row details{width:100%}.row details form{margin-top:10px;display:grid}
 summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .stack2{display:grid;gap:28px}.card b{align-self:start}
+nav,.hero,.flash{padding-inline:max(5vw,16px,(100% - 1180px)/2)}
