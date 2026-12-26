@@ -1,6 +1,6 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js';
 import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, sendPasswordResetEmail, updatePassword, deleteUser, reauthenticateWithCredential, EmailAuthProvider } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js';
-import { getFirestore, doc, collection, onSnapshot, setDoc, updateDoc, deleteDoc, addDoc, getDoc, serverTimestamp, arrayUnion, arrayRemove, deleteField } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js';
+import { getFirestore, doc, collection, onSnapshot, setDoc, updateDoc, deleteDoc, addDoc, getDoc, serverTimestamp, arrayUnion, arrayRemove } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js';
 import { firebaseConfig } from './config.js';
 
 const app = initializeApp(firebaseConfig), auth = getAuth(app), db = getFirestore(app);
@@ -66,7 +66,7 @@ function drawLessons() {
   const id = v.id; api.then(YT => { const f = $('#yt'); if (f && cur === id) new YT.Player(f, { events: { onStateChange: e => { if (e.data === 0 && !seen.includes(id)) mark(id, true); } } }); });
 }
 const api = new Promise(r => { window.onYouTubeIframeAPIReady = () => r(window.YT); const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.append(s); });
-const mark = (id, on) => setDoc(doc(db, 'izleme', user.uid), { izlenen: on ? arrayUnion(id) : arrayRemove(id), zaman: { [id]: on ? serverTimestamp() : deleteField() }, son: serverTimestamp() }, { merge: true }).catch(e => say(err(e)));
+const mark = (id, on) => setDoc(doc(db, 'izleme', user.uid), { izlenen: on ? arrayUnion(id) : arrayRemove(id), zaman: { [id]: on ? serverTimestamp() : null }, son: serverTimestamp() }, { merge: true }).catch(e => say(err(e)));
 function drawAdmin() {
   const open = new Set([...document.querySelectorAll('#yonetim details[open]')].map(d => d.dataset.k));
   const typing = document.activeElement?.closest('#vadm');
