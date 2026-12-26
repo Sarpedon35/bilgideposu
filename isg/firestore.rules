@@ -1,0 +1,48 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function girisli() { return request.auth != null; }
+    function yonetici() { return girisli() && exists(/databases/$(database)/documents/yoneticiler/$(request.auth.uid)); }
+    function onayli() { return girisli() && get(/databases/$(database)/documents/uyeler/$(request.auth.uid)).data.durum == 'onay'; }
+    function metin(v, enAz, enCok) { return v is string && v.size() >= enAz && v.size() <= enCok; }
+
+    // Yönetici listesi yalnızca Firebase konsolundan değişir.
+    match /yoneticiler/{uid} { allow get: if girisli() && request.auth.uid == uid; }
+
+    match /uyeler/{uid} {
+      allow get: if girisli() && request.auth.uid == uid || yonetici();
+      allow list: if yonetici();
+      allow create: if girisli() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['ad', 'eposta', 'tur', 'meslek', 'il', 'durum', 'tarih'])
+        && metin(request.resource.data.ad, 1, 60)
+        && request.resource.data.eposta == request.auth.token.email
+        && request.resource.data.tur in ['cirak', 'kalfa', 'usta']
+        && metin(request.resource.data.meslek, 0, 60)
+        && metin(request.resource.data.il, 0, 40)
+        && request.resource.data.durum == 'bekliyor'
+        && request.resource.data.tarih == request.time;
+      allow update: if yonetici()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['durum'])
+        && request.resource.data.durum in ['bekliyor', 'onay', 'ret'];
+      allow delete: if girisli() && request.auth.uid == uid || yonetici();
+    }
+
+    match /videolar/{id} {
+      allow read: if yonetici() || onayli();
+      allow create, update: if yonetici()
+        && request.resource.data.keys().hasOnly(['yt', 'baslik', 'tarih'])
+        && request.resource.data.yt.matches('^[A-Za-z0-9_-]{11}$')
+        && metin(request.resource.data.baslik, 1, 120);
+      allow delete: if yonetici();
+    }
+
+    match /izleme/{uid} {
+      allow get: if girisli() && request.auth.uid == uid || yonetici();
+      allow list: if yonetici();
+      allow create, update: if girisli() && request.auth.uid == uid && (yonetici() || onayli())
+        && request.resource.data.keys().hasOnly(['izlenen'])
+        && request.resource.data.izlenen is list && request.resource.data.izlenen.size() <= 500;
+      allow delete: if girisli() && request.auth.uid == uid || yonetici();
+    }
+  }
+}
