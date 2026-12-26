@@ -1,13 +1,13 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js';
 import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, sendPasswordResetEmail, updatePassword, deleteUser, reauthenticateWithCredential, EmailAuthProvider } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js';
-import { getFirestore, doc, collection, onSnapshot, setDoc, updateDoc, deleteDoc, addDoc, getDoc, serverTimestamp, arrayUnion, arrayRemove } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js';
+import { getFirestore, doc, collection, onSnapshot, setDoc, updateDoc, deleteDoc, addDoc, getDoc, serverTimestamp, arrayUnion, arrayRemove, deleteField } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js';
 import { firebaseConfig } from './config.js';
 
 const app = initializeApp(firebaseConfig), auth = getAuth(app), db = getFirestore(app);
 auth.languageCode = 'tr';
 const $ = s => document.querySelector(s), E = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const TUR = { cirak: 'Çırak', kalfa: 'Kalfa', usta: 'Usta' }, DURUM = { bekliyor: 'Onay bekliyor', onay: 'Onaylı üye', ret: 'Kabul edilmedi' };
-let user = null, me = null, boss = false, ready = false, videos = null, seen = [], members = null, seenBy = {}, cur = '', stops = [], listening = '';
+let user = null, me = null, boss = false, ready = false, videos = null, seen = [], members = null, seenBy = {}, times = {}, cur = '', stops = [], listening = '';
 const inside = () => boss || me?.durum === 'onay';
 const info = u => E([TUR[u.tur], u.meslek, u.il].filter(Boolean).join(', '));
 const say = t => { $('#flash').hidden = !t; $('#flash p').textContent = t || ''; if (t) scrollTo(0, 0); };
@@ -38,7 +38,7 @@ function account() {
 <form data-f="ayril"><p class="full">Üyelikten ayrılınca hesabınız ve bütün bilgileriniz silinir. Bu geri alınamaz.</p><label class="full">Şifreniz<input type="password" name="eski" required autocomplete="current-password"></label><div class="acts full"><button class="btn alt">Hesabımı sil</button></div></form>`);
 }
 const lessons = () => '<section class="band" id="egitim"><div class="in"><div class="eh"><div><h2>İş sağlığı ve güvenliği</h2><p style="margin-top:10px">Video bitince izlendi olarak işaretlenir.</p></div><div class="pg" id="pg"></div></div><div class="cls"><div><div class="scr on" id="scr"></div><div class="under" id="under"></div></div><ol class="vl" id="vl"></ol></div></div></section>';
-const manage = () => '<section class="band" id="yonetim"><div class="in"><h2>Yönetim</h2><h3 style="margin:30px 0 14px">Video ekle</h3><form data-f="video"><label class="full">YouTube bağlantısı<input type="url" name="url" required placeholder="https://www.youtube.com/watch?v=…"></label><label class="full">Video başlığı<input name="baslik" maxlength="120" required></label><div class="acts full"><button class="btn">Videoyu ekle</button></div></form><div id="vadm"></div><h3 style="margin:44px 0 0">Başvurular ve üyeler</h3><div id="uadm"></div></div></section>';
+const manage = () => '<section class="band" id="yonetim"><div class="in"><h2>Yönetim</h2><h3 style="margin:30px 0 14px">Video ekle</h3><form data-f="video"><label class="full">YouTube bağlantısı<input type="url" name="url" required placeholder="https://www.youtube.com/watch?v=…"></label><label class="full">Video başlığı<input name="baslik" maxlength="120" required></label><div class="acts full"><button class="btn">Videoyu ekle</button></div></form><div id="vadm"></div><h3 style="margin:44px 0 0">Başvurular ve üyeler</h3><div id="uadm"></div><h3 style="margin:44px 0 0">Son izlemeler</h3><div id="iadm"></div></div></section>';
 
 let shown = '';
 function draw() {
@@ -66,11 +66,15 @@ function drawLessons() {
   const id = v.id; api.then(YT => { const f = $('#yt'); if (f && cur === id) new YT.Player(f, { events: { onStateChange: e => { if (e.data === 0 && !seen.includes(id)) mark(id, true); } } }); });
 }
 const api = new Promise(r => { window.onYouTubeIframeAPIReady = () => r(window.YT); const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.append(s); });
-const mark = (id, on) => setDoc(doc(db, 'izleme', user.uid), { izlenen: on ? arrayUnion(id) : arrayRemove(id) }, { merge: true }).catch(e => say(err(e)));
+const mark = (id, on) => setDoc(doc(db, 'izleme', user.uid), { izlenen: on ? arrayUnion(id) : arrayRemove(id), zaman: { [id]: on ? serverTimestamp() : deleteField() }, son: serverTimestamp() }, { merge: true }).catch(e => say(err(e)));
 function drawAdmin() {
   const open = new Set([...document.querySelectorAll('#yonetim details[open]')].map(d => d.dataset.k));
   const typing = document.activeElement?.closest('#vadm');
   if (videos && !typing) $('#vadm').innerHTML = list().map(v => `<article class="row"><div><h3>${E(v.baslik)}</h3></div><p>youtube.com/watch?v=${E(v.yt)}</p><div class="acts"><details data-k="${E(v.id)}"${open.has(v.id) ? ' open' : ''}><summary>Düzenle</summary><form data-f="video" data-id="${E(v.id)}"><label class="full">Bağlantı<input type="url" name="url" required value="https://www.youtube.com/watch?v=${E(v.yt)}"></label><label class="full">Başlık<input name="baslik" maxlength="120" required value="${E(v.baslik)}"></label><button class="btn full">Kaydet</button></form></details><button class="btn alt" data-vdel="${E(v.id)}" data-sure="Evet, videoyu sil">Sil</button></div></article>`).join('');
+  if (members && videos) {
+    const l = Object.entries(times).flatMap(([u, z]) => Object.entries(z).filter(([v, t]) => t && seenBy[u]?.includes(v)).map(([v, t]) => ({ ad: members.find(x => x.id === u)?.ad, video: videos.find(x => x.id === v)?.baslik, t }))).filter(x => x.ad && x.video).sort((a, b) => b.t.toMillis() - a.t.toMillis()).slice(0, 30);
+    $('#iadm').innerHTML = l.length ? l.map(x => `<article class="row"><h3>${E(x.ad)}</h3><p class="tag">${E(x.video)}</p><p>${x.t.toDate().toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' })}</p></article>`).join('') : '<p class="note" style="margin-top:14px">Bir üye video izleyince burada görünür.</p>';
+  }
   if (members) $('#uadm').innerHTML = members.length ? [...members].sort((a, b) => (a.durum !== 'bekliyor') - (b.durum !== 'bekliyor') || (b.tarih?.toMillis?.() ?? 0) - (a.tarih?.toMillis?.() ?? 0)).map(u => `<article class="row"><div><h3>${E(u.ad)}</h3><p>${info(u)}</p><p class="tag">${DURUM[u.durum]}</p></div><div><p>${E(u.eposta)}</p><p>Kayıt: ${u.tarih ? u.tarih.toDate().toLocaleDateString('tr-TR') : ''}</p><p class="tag">${(videos || []).length} videodan ${(videos || []).filter(v => seenBy[u.id]?.includes(v.id)).length} tanesini izledi</p></div><div class="acts">${u.durum !== 'onay' ? `<button class="btn" data-u="${E(u.id)}" data-d="onay">Onayla</button>` : ''}${u.durum !== 'ret' ? `<button class="btn alt" data-u="${E(u.id)}" data-d="ret">${u.durum === 'onay' ? 'Onayı kaldır' : 'Reddet'}</button>` : ''}<button class="btn alt" data-udel="${E(u.id)}" data-sure="Evet, üyeyi sil">Sil</button></div></article>`).join('') : '<div class="empty"><h3>Henüz başvuru yok</h3><p>Yeni başvurular burada görünür.</p></div>';
 }
 
@@ -120,7 +124,7 @@ function listen() {
   const want = boss ? 'boss' : inside() ? 'uye' : ''; if (want === listening) return; listening = want; stops.splice(1).forEach(s => s()); videos = members = null; seen = [];
   if (!want) return;
   stops.push(onSnapshot(collection(db, 'videolar'), s => { videos = rows(s); draw(); }, fail), onSnapshot(doc(db, 'izleme', user.uid), s => { seen = s.data()?.izlenen || []; draw(); }, fail));
-  if (boss) stops.push(onSnapshot(collection(db, 'uyeler'), s => { members = rows(s); draw(); }, fail), onSnapshot(collection(db, 'izleme'), s => { seenBy = Object.fromEntries(s.docs.map(d => [d.id, d.data().izlenen || []])); draw(); }, fail));
+  if (boss) stops.push(onSnapshot(collection(db, 'uyeler'), s => { members = rows(s); draw(); }, fail), onSnapshot(collection(db, 'izleme'), s => { seenBy = Object.fromEntries(s.docs.map(d => [d.id, d.data().izlenen || []])); times = Object.fromEntries(s.docs.map(d => [d.id, d.data({ serverTimestamps: 'estimate' }).zaman || {}])); draw(); }, fail));
 }
 async function follow(u) {
   if (busy) return; stops.forEach(s => s()); stops = []; listening = ''; user = u; me = null; boss = false; videos = members = null; seen = []; cur = '';

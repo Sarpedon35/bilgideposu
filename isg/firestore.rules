@@ -40,8 +40,10 @@ service cloud.firestore {
       allow get: if girisli() && request.auth.uid == uid || yonetici();
       allow list: if yonetici();
       allow create, update: if girisli() && request.auth.uid == uid && (yonetici() || onayli())
-        && request.resource.data.keys().hasOnly(['izlenen'])
-        && request.resource.data.izlenen is list && request.resource.data.izlenen.size() <= 500;
+        && request.resource.data.keys().hasOnly(['izlenen', 'zaman', 'son'])
+        && request.resource.data.izlenen is list && request.resource.data.izlenen.size() <= 500
+        && request.resource.data.zaman is map && request.resource.data.zaman.size() <= 500
+        && request.resource.data.son == request.time;
       allow delete: if girisli() && request.auth.uid == uid || yonetici();
     }
   }
