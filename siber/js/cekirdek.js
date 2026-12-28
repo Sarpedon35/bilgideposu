@@ -138,7 +138,7 @@ const KALIP = {
 /* Aç/kapat düğmesi */
 const anahtarD = (ad, f, acik) => { const b = el('button', { type: 'button', class: 'sw', role: 'switch', 'aria-checked': String(!!acik), onclick: () => { const v = b.getAttribute('aria-checked') !== 'true'; b.setAttribute('aria-checked', String(v)); f(v); } }, el('i'), el('span', null, ad)); return b; };
 const dugmeD = (ad, f, c) => el('button', { type: 'button', class: 'dugme ' + (c || 'ikinci'), onclick: f }, ad);
-const tabloD = (bas, sat, c) => el('div', { class: 'tablo ' + (c || ''), tabIndex: 0, role: 'region', 'aria-label': 'Tablo: ' + bas.join(', ') }, el('table', null, el('thead', null, el('tr', null, bas.map(b => el('th', null, b)))), el('tbody', null, sat.map(r => { const { c: rc, h } = Array.isArray(r) ? { h: r } : r; return el('tr', { class: rc }, h.map(x => el('td', null, x))); }))));
+const tabloD = (bas, sat, c) => el('div', { class: 'tablo ' + (c || ''), tabIndex: 0, role: 'region', 'aria-label': 'Tablo: ' + bas.join(', ') }, el('table', null, el('thead', null, el('tr', null, bas.map(b => el('th', null, b)))), el('tbody', null, sat.map(r => { const { c: rc, h } = Array.isArray(r) ? { h: r } : r; return el('tr', { class: rc }, h.map((x, i) => el('td', { 'data-l': bas[i] || '' }, x))); }))));
 /* Kısa yanıt alanı: doğruysa hedefi tamamlar */
 const yanitD = (k, i, etiket, dogru, ipucu) => {
   const g = el('input', { type: 'text', id: 'y' + i, autocomplete: 'off', spellcheck: false }), n = s => s.toLocaleLowerCase('tr').replace(/\s+/g, ' ').trim();
